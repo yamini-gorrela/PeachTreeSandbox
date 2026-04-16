@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Show_Block_and_Return_Button__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Accounting Seed system field to control Block and Return button visibility</description>
+    <formula>IF(AND( NOT(AcctSeed__Ledger_Payment_Services__c), ISPICKVAL(AcctSeed__Type__c , &quot;AS Pay&quot;), OR(ISPICKVAL(AcctSeed__AS_Pay_Type__c,&quot;Virtual Card&quot;), AND(ISBLANK(TEXT(AcctSeed__AS_Pay_Type__c)), ISPICKVAL(AcctSeed__Vendor__r.AcctSeed__AS_Pay_Type__c,&quot;Virtual Card&quot;))),NOT(ISPICKVAL(AcctSeed__Status__c, &quot;In Process&quot;)), NOT(ISPICKVAL(AcctSeed__Status__c, &quot;Approved&quot;)), NOT(ISBLANK(AcctSeed__Payment_Method__c))), true, false)</formula>
+    <inlineHelpText>Accounting Seed system field to control Block and Return button visibility</inlineHelpText>
+    <label>Show Block and Return Button</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

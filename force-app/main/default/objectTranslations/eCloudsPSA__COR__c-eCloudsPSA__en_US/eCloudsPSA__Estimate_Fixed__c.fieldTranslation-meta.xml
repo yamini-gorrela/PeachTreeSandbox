@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select Estimate or Fixed depending if your indicated price / hours of effort is fixed price or estimate. --></help>
+    <label><!-- COR-Quote Type --></label>
+    <name>eCloudsPSA__Estimate_Fixed__c</name>
+    <picklistValues>
+        <masterLabel>Estimate</masterLabel>
+        <translation><!-- Estimate --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fixed</masterLabel>
+        <translation><!-- Fixed --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Cost to Client</masterLabel>
+        <translation><!-- No Cost to Client --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

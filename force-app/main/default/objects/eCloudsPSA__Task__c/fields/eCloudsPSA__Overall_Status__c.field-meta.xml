@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Overall_Status__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>if ( eCloudsPSA__Complete__c == true, &apos;Complete&apos;,
+if ( and( eCloudsPSA__Days_Late_Formula__c &gt; 0, eCloudsPSA__Blocked__c ),
+if(Len( Text(eCloudsPSA__Task_Stage__c))&gt;0 , &apos;Late &amp; Blocked &apos; &amp; Text(eCloudsPSA__Task_Stage__c), &apos;Late &amp; Blocked&apos;),
+if (eCloudsPSA__Days_Late_Formula__c &gt; 0,
+if(Len( Text(eCloudsPSA__Task_Stage__c))&gt;0, &apos;Late &apos; &amp; text(eCloudsPSA__Task_Stage__c), &apos;Late&apos;),
+if(eCloudsPSA__Blocked__c == true,
+if(Len( Text(eCloudsPSA__Task_Stage__c))&gt;0, &apos;Blocked &apos; &amp; text(eCloudsPSA__Task_Stage__c), &apos;Blocked&apos;),
+if(Len( Text(eCloudsPSA__Task_Stage__c))&gt;0, &apos;Open &apos; &amp; Text(eCloudsPSA__Task_Stage__c), &apos;Open&apos;)
+))))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Overall Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

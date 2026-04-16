@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Billing</fullName>
+    <active>true</active>
+    <label>Billing</label>
+    <picklistValues>
+        <picklist>eCloudsPSA__Active__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Billing_Terms__c</picklist>
+        <values>
+            <fullName>Net 30</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net 45</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net 60</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Building_Type__c</picklist>
+        <values>
+            <fullName>Commercial %28office%2C retail%2C restaurant%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Community Centre %28art%2C athletic%2C parks%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dealerships</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Entertainment %28hotel%2C casino%2C theater%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Hall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>High Rise Residential %2813%2B%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Institutional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Light Industrial %28warehouse%2C manufacturing%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low Rise Residential %281-6%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mid Rise Residential %287-12%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Place of Worship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Schools %28K - 12%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single-family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Social Housing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Townhouses</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transportation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Construction__c</picklist>
+        <values>
+            <fullName>Addition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renovation%2FRetrofit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seismic</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Is_FormatDrawing_Revit__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Material_Type__c</picklist>
+        <values>
+            <fullName>Cold Form Steel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Concrete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Masonry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mass Timber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Steel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tilt-up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Woodframe</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Owner_Type__c</picklist>
+        <values>
+            <fullName>Civic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indigenous</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Institution</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Provincial%2Ffederal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Priority__c</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Normal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Project_Size__c</picklist>
+        <values>
+            <fullName>Large Project %28200-500%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Managed Service Large %28ongoing%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Managed Service Small %28ongoing%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mega Project %28500%2B%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>QuickStart %2820-80 hours%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard Project %2880-200%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Region__c</picklist>
+        <values>
+            <fullName>BC North</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gulf Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kootenays</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Metro Vancouver</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Okanagan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ontario</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Out of Country</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Out of Province - not Ontario</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sea to Sky</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sunshine Coast</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vancouver Island</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Stage__c</picklist>
+        <values>
+            <fullName>Awating Kick Off</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initialization</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Master Template</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Project Start</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Resource Allocation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Status__c</picklist>
+        <values>
+            <fullName>Active</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Draft</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inactive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On Hold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Sub_Types__c</picklist>
+        <values>
+            <fullName>Article</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Client Content</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Infographic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interactive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Key Account</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Questline Content</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Video</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Types__c</picklist>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renewal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

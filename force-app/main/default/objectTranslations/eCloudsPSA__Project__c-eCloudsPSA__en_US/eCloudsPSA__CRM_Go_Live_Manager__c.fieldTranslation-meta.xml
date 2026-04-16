@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- CRM Go Live Manager --></label>
+    <name>eCloudsPSA__CRM_Go_Live_Manager__c</name>
+    <relationshipLabel><!-- eProjects (CRM Go Live Manager) --></relationshipLabel>
+</CustomFieldTranslation>

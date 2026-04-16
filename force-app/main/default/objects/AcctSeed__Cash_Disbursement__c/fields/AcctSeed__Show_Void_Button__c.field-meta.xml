@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Show_Void_Button__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Accounting Seed system field to control Void button visibility</description>
+    <formula>IF(AND(ISPICKVAL(AcctSeed__Type__c, &quot;AS Pay&quot;), OR(ISPICKVAL(AcctSeed__AS_Pay_Type__c,&quot;Virtual Card&quot;), AND(ISBLANK(TEXT(AcctSeed__AS_Pay_Type__c)), ISPICKVAL(AcctSeed__Vendor__r.AcctSeed__AS_Pay_Type__c,&quot;Virtual Card&quot;)))), false, true)</formula>
+    <inlineHelpText>Accounting Seed system field to control Void button visibility</inlineHelpText>
+    <label>Show Void Button</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Make sure to add adequate time for UAT testing. --></help>
+    <label><!-- COR-EST. Estimated Completion --></label>
+    <name>eCloudsPSA__Finish_Date__c</name>
+</CustomFieldTranslation>

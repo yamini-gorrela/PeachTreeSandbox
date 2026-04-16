@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Bachelor&apos;s or equivalent level. --></label>
+    <name>eCloudsPSA__Bachelor_s_or_equivalent_level__c</name>
+</CustomFieldTranslation>

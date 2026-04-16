@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- More Information Placement --></label>
+    <name>AcctSeed__More_Information_Placement__c</name>
+    <picklistValues>
+        <masterLabel>Footer - Left</masterLabel>
+        <translation><!-- Footer - Left --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Footer - Right</masterLabel>
+        <translation><!-- Footer - Right --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Header - Left</masterLabel>
+        <translation><!-- Header - Left --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Header - Right</masterLabel>
+        <translation><!-- Header - Right --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

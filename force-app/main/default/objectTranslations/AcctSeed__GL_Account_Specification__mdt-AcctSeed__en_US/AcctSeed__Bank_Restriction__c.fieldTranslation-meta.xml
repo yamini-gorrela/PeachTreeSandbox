@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Bank Restriction --></label>
+    <name>AcctSeed__Bank_Restriction__c</name>
+    <picklistValues>
+        <masterLabel>Must NOT be Bank</masterLabel>
+        <translation><!-- Must NOT be Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Must be Bank</masterLabel>
+        <translation><!-- Must be Bank --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>No Restriction</masterLabel>
+        <translation><!-- No Restriction --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

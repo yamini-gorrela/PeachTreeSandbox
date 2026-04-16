@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- taskobjmasterdetail --></label>
+    <name>eCloudsPSA__task_objmasterdetail_del__c</name>
+    <relationshipLabel><!-- eTimes (taskobjmasterdetail) --></relationshipLabel>
+</CustomFieldTranslation>

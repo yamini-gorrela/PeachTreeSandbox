@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Display_More_Information__c</fullName>
+    <defaultValue>true</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Indicates whether to display additional information on the report</description>
+    <inlineHelpText>When checked, additional information will be displayed on the report</inlineHelpText>
+    <label>Display More Information</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

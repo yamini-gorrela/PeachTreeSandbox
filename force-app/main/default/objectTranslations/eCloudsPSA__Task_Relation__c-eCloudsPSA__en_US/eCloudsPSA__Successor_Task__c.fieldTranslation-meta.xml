@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Successor Task --></label>
+    <name>eCloudsPSA__Successor_Task__c</name>
+    <relationshipLabel><!-- Task Relations (Successor Task) --></relationshipLabel>
+</CustomFieldTranslation>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Payments made directly on this payment processor’s portal are associated with this ledger, so that they can be brought into Accounting Seed as cash receipts. --></help>
+    <label><!-- Default Ledger --></label>
+    <lookupFilter>
+        <errorMessage><!-- Default Ledger on the Payment Processor must be an Active Primary Ledger --></errorMessage>
+    </lookupFilter>
+    <name>AcctSeed__Default_Ledger__c</name>
+    <relationshipLabel><!-- Payment Processors --></relationshipLabel>
+</CustomFieldTranslation>

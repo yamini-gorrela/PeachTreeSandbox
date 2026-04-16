@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Payment Proposal Line</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Payment Proposal Lines</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Aggregate Payment Proposal Lines --></label>
+        <name>AcctSeed__Aggregate_Payment_Proposal_Lines</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Detail Payment Proposal Lines --></label>
+        <name>AcctSeed__Detail_Payment_Proposal_Lines</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Non Aggregate Payment Proposal Lines --></label>
+        <name>AcctSeed__Non_Aggregate_Payment_Proposal_Lines</name>
+    </fieldSets>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- The Vendor on the Payable must match the Vendor on the parent Payment Proposal Line --></errorMessage>
+        <name>AcctSeed__Vendor_validation</name>
+    </validationRules>
+</CustomObjectTranslation>

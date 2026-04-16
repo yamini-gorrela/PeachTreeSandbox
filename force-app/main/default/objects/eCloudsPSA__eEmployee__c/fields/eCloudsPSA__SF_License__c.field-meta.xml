@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__SF_License__c</fullName>
+    <deprecated>false</deprecated>
+    <label>SF License</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Employee Community</fullName>
+                <default>false</default>
+                <label>Employee Community</label>
+            </value>
+            <value>
+                <fullName>Partner Community</fullName>
+                <default>false</default>
+                <label>Partner Community</label>
+            </value>
+            <value>
+                <fullName>Salesforce</fullName>
+                <default>false</default>
+                <label>Salesforce</label>
+            </value>
+            <value>
+                <fullName>Platform</fullName>
+                <default>false</default>
+                <label>Platform</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

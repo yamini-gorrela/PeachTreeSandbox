@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Auto-fills with cleared balance of the prior reconciliation upon creation or upon changing the status to ‘Completed’. Can be input manually using Override Beginning Balance checkbox. --></help>
+    <label><!-- Beginning Balance --></label>
+    <name>AcctSeed__Beginning_Balance__c</name>
+</CustomFieldTranslation>

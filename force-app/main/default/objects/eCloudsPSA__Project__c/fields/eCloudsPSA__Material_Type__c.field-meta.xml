@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Material_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Material Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Tilt-up</fullName>
+                <default>false</default>
+                <label>Tilt-up</label>
+            </value>
+            <value>
+                <fullName>Concrete</fullName>
+                <default>false</default>
+                <label>Concrete</label>
+            </value>
+            <value>
+                <fullName>Steel</fullName>
+                <default>false</default>
+                <label>Steel</label>
+            </value>
+            <value>
+                <fullName>Woodframe</fullName>
+                <default>false</default>
+                <label>Woodframe</label>
+            </value>
+            <value>
+                <fullName>Mass Timber</fullName>
+                <default>false</default>
+                <label>Mass Timber</label>
+            </value>
+            <value>
+                <fullName>Masonry</fullName>
+                <default>false</default>
+                <label>Masonry</label>
+            </value>
+            <value>
+                <fullName>Cold Form Steel</fullName>
+                <default>false</default>
+                <label>Cold Form Steel</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

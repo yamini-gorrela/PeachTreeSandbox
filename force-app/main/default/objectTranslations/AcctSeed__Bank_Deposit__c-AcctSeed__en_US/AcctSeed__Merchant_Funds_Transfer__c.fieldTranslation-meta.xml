@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Related journal entry which transferred the funds for this batch of payments from the Merchant GL Account to the Bank GL Account. Note: the Merchant GL Account and Bank GL Account are configured on the Payment Processor record. --></help>
+    <label><!-- Merchant Funds Transfer --></label>
+    <name>AcctSeed__Merchant_Funds_Transfer__c</name>
+    <relationshipLabel><!-- Bank Deposits --></relationshipLabel>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used in the management reporter. Asset and Revenue amounts will appear as positive. Liability, Equity and Expense amounts will appear as negative. --></help>
+    <label><!-- Report Amount --></label>
+    <name>AcctSeed__Report_Amount__c</name>
+</CustomFieldTranslation>

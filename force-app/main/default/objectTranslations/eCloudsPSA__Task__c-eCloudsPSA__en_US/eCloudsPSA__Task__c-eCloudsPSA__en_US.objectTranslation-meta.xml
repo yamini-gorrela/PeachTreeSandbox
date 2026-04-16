@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>eTask</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>eTasks</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- CreatetaskFieldSet --></label>
+        <name>eCloudsPSA__CreatetaskFieldSet</name>
+    </fieldSets>
+    <recordTypes>
+        <label><!-- Bug --></label>
+        <name>eCloudsPSA__Bug</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Requirement --></label>
+        <name>eCloudsPSA__Requirement</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

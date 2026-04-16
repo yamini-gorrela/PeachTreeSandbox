@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Standard_leave</fullName>
+    <fields>eCloudsPSA__eEmployee__c</fields>
+    <fields>Name</fields>
+    <fields>eCloudsPSA__Leave_Type__c</fields>
+    <fields>eCloudsPSA__Status__c</fields>
+    <label>Standard leave</label>
+</CompactLayout>

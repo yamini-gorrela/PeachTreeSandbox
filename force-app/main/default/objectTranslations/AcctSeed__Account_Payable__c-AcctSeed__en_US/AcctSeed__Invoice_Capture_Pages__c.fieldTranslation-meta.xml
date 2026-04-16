@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The desired pages of the default file to be captured by AI Invoice Capture. Must be a comma separated list of page numbers (i.e. 1,3,4) or a colon separated range (i.e. 1:5) but not both. --></help>
+    <label><!-- Invoice Capture Pages --></label>
+    <name>AcctSeed__Invoice_Capture_Pages__c</name>
+</CustomFieldTranslation>

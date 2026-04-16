@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Check this to switch debits to credits and credits to debits on bank transactions for this Financial Institution Account. --></help>
+    <label><!-- Reverse Sign --></label>
+    <name>AcctSeed__Reverse_Sign__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If this checkbox is checked, this indicates that the Payable may be a potential duplicate and should be reviewed further and deleted if necessary. --></help>
+    <label><!-- Duplicate --></label>
+    <name>AcctSeed__Duplicate__c</name>
+</CustomFieldTranslation>

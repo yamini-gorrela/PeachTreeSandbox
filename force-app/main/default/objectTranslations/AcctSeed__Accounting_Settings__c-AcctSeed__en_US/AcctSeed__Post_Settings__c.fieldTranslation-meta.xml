@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- When set to Header-level post, Billing’s Accounts Receivable and Payable’s Accounts Payable transactions are aggregated and shown on the header. When set to Line-level Post, the transactions are shown per line on individual line records. --></help>
+    <label><!-- Post Settings --></label>
+    <name>AcctSeed__Post_Settings__c</name>
+    <picklistValues>
+        <masterLabel>Header-Level Post</masterLabel>
+        <translation><!-- Header-Level Post --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Line-Level Post</masterLabel>
+        <translation><!-- Line-Level Post --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

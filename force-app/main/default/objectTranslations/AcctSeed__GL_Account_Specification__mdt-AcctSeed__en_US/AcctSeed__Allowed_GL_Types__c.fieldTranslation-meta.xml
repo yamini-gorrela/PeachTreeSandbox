@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Allowed GL Types --></label>
+    <name>AcctSeed__Allowed_GL_Types__c</name>
+    <picklistValues>
+        <masterLabel>Any</masterLabel>
+        <translation><!-- Any --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Balance Sheet</masterLabel>
+        <translation><!-- Balance Sheet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash Flow</masterLabel>
+        <translation><!-- Cash Flow --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Expense</masterLabel>
+        <translation><!-- Expense --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Revenue</masterLabel>
+        <translation><!-- Revenue --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

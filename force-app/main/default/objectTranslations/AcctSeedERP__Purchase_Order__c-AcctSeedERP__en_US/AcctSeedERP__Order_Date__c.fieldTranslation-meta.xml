@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The date the Purchase Order was created. --></help>
+    <label><!-- Order Date --></label>
+    <name>AcctSeedERP__Order_Date__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>AcctSeed__Type__c</name>
+    <picklistValues>
+        <masterLabel>Accounting Close</masterLabel>
+        <translation><!-- Accounting Close --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accounts Payable</masterLabel>
+        <translation><!-- Accounts Payable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accounts Receivable</masterLabel>
+        <translation><!-- Accounts Receivable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amortize Expense</masterLabel>
+        <translation><!-- Amortize Expense --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Amortize Revenue</masterLabel>
+        <translation><!-- Amortize Revenue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash Basis Accounting</masterLabel>
+        <translation><!-- Cash Basis Accounting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash Flow Category</masterLabel>
+        <translation><!-- Cash Flow Category --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>General Ledger</masterLabel>
+        <translation><!-- General Ledger --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Multi-Currency Settings</masterLabel>
+        <translation><!-- Multi-Currency Settings --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Costing</masterLabel>
+        <translation><!-- Product Costing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Project Accounting</masterLabel>
+        <translation><!-- Project Accounting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>User Defined</masterLabel>
+        <translation><!-- User Defined --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

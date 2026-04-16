@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>AP Credit Memo</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>AP Credit Memos</value>
+    </caseValues>
+    <startsWith>Vowel</startsWith>
+    <validationRules>
+        <errorMessage><!-- Invoice and Credit Memo must have the same Payee. --></errorMessage>
+        <name>AcctSeed__Invoice_and_Credit_Memo_Same_Payee</name>
+    </validationRules>
+</CustomObjectTranslation>

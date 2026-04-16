@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Standard_eemployee</fullName>
+    <fields>eCloudsPSA__Email__c</fields>
+    <fields>eCloudsPSA__Employee_Role__c</fields>
+    <fields>eCloudsPSA__Title__c</fields>
+    <fields>eCloudsPSA__Birth_Date__c</fields>
+    <fields>eCloudsPSA__Account__c</fields>
+    <fields>eCloudsPSA__Phone__c</fields>
+    <label>Standard eemployee</label>
+</CompactLayout>

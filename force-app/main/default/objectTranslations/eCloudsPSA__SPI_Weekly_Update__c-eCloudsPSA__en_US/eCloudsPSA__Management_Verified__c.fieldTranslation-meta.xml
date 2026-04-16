@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Management to verify if all PD To-Dos are done --></help>
+    <label><!-- Management Verified --></label>
+    <name>eCloudsPSA__Management_Verified__c</name>
+</CustomFieldTranslation>

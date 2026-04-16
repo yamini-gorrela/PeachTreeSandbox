@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Asst. Dev Manger --></label>
+    <name>eCloudsPSA__Asst_Dev_Manger__c</name>
+    <relationshipLabel><!-- eProjects (Asst. Dev Manger) --></relationshipLabel>
+</CustomFieldTranslation>

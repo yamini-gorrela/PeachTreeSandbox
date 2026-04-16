@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Supports Tax Inclusive calculations. This field gets its value from the Tax Inclusive checkbox on the related Tax Group on the Billing Line. --></help>
+    <label><!-- Tax Inclusive --></label>
+    <name>AcctSeed__Tax_Inclusive__c</name>
+</CustomFieldTranslation>

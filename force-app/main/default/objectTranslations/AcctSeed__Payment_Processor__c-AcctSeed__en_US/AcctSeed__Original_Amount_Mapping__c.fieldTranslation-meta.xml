@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The custom field you selected in Sola to save the original amount. --></help>
+    <label><!-- Original Amount Mapping --></label>
+    <name>AcctSeed__Original_Amount_Mapping__c</name>
+</CustomFieldTranslation>

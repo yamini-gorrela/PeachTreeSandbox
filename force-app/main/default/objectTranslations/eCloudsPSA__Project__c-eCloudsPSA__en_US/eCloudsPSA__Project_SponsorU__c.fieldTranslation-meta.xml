@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Project Sponsor --></label>
+    <name>eCloudsPSA__Project_SponsorU__c</name>
+    <relationshipLabel><!-- eProjects --></relationshipLabel>
+</CustomFieldTranslation>

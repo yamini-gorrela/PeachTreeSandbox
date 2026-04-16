@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If enabled, when a journal entry is created from this recurring journal entry, it will have the Auto-Reverse checkbox checked. --></help>
+    <label><!-- Auto-Reverse --></label>
+    <name>AcctSeed__Auto_Reverse__c</name>
+</CustomFieldTranslation>

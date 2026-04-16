@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- TE Category --></label>
+    <name>eCloudsPSA__TE_Category__c</name>
+    <picklistValues>
+        <masterLabel>Billable</masterLabel>
+        <translation><!-- Billable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Billable - Enterprise</masterLabel>
+        <translation><!-- Billable - Enterprise --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Investment</masterLabel>
+        <translation><!-- Investment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Learning</masterLabel>
+        <translation><!-- Learning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non billable</masterLabel>
+        <translation><!-- Non billable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Overhead</masterLabel>
+        <translation><!-- Overhead --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

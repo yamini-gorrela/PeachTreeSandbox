@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Total_Expense_Plus_Markup__c</fullName>
+    <deprecated>false</deprecated>
+    <formula>IF(  eCloudsPSA__Markup__c  = true, ( eCloudsPSA__Total_Expense__c  + (eCloudsPSA__Total_Expense__c * (  eCloudsPSA__eProject__r.eCloudsPSA__Markup_Percentage__c))) ,eCloudsPSA__Total_Expense__c )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Expense Plus Markup</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

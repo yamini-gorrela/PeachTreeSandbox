@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used with Pay screens only: Enter a discount amount to override any default set on the related Account. Once paid, this populates with the discount applied on this Payable. --></help>
+    <label><!-- Discount Amount --></label>
+    <name>AcctSeed__Discount_Amount__c</name>
+</CustomFieldTranslation>

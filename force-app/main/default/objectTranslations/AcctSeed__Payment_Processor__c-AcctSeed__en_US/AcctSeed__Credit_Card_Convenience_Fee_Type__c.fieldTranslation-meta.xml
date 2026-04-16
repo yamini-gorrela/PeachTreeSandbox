@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Relates to payments made within Salesforce. Select a flat fee or percentage for adding convenience fees to credit card payments. --></help>
+    <label><!-- Credit Card Convenience Fee Type --></label>
+    <name>AcctSeed__Credit_Card_Convenience_Fee_Type__c</name>
+    <picklistValues>
+        <masterLabel>CC Flat Fee</masterLabel>
+        <translation><!-- CC Flat Fee --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CC Percent</masterLabel>
+        <translation><!-- CC Percent --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

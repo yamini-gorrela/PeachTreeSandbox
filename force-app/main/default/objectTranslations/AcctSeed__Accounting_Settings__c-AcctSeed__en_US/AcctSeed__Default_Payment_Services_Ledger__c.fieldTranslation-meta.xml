@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The primary ledger for Payment Services. --></help>
+    <label><!-- Default Payment Services Ledger --></label>
+    <name>AcctSeed__Default_Payment_Services_Ledger__c</name>
+    <relationshipLabel><!-- Accounting Settings (Default Payment Services Ledger) --></relationshipLabel>
+</CustomFieldTranslation>

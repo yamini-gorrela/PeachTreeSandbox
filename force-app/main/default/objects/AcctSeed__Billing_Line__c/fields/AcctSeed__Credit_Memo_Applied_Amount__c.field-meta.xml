@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Credit_Memo_Applied_Amount__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Amount of Credit applied for this specific Billing Line. This is a roll up of Billing Credit Memo applied amounts related to this specific Billing Line.</description>
+    <inlineHelpText>The amount applied from Credit Memos.</inlineHelpText>
+    <label>Credit Memo Applied Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

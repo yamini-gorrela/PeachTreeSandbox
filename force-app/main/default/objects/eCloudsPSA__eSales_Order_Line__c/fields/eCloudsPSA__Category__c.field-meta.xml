@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Category__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Sub Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Interest on Late Payment</fullName>
+                <default>false</default>
+                <label>Interest on Late Payment</label>
+            </value>
+            <value>
+                <fullName>Parking</fullName>
+                <default>false</default>
+                <label>Parking</label>
+            </value>
+            <value>
+                <fullName>External Plotting</fullName>
+                <default>false</default>
+                <label>External Plotting</label>
+            </value>
+            <value>
+                <fullName>Plots - 24x18 Arch C</fullName>
+                <default>false</default>
+                <label>Plots - 24x18 Arch C</label>
+            </value>
+            <value>
+                <fullName>Plots - 24x36 Arch D</fullName>
+                <default>false</default>
+                <label>Plots - 24x36 Arch D</label>
+            </value>
+            <value>
+                <fullName>Plots - 34x22 Ansi D</fullName>
+                <default>false</default>
+                <label>Plots - 34x22 Ansi D</label>
+            </value>
+            <value>
+                <fullName>Plots - 36x48 Arch E</fullName>
+                <default>false</default>
+                <label>Plots - 36x48 Arch E</label>
+            </value>
+            <value>
+                <fullName>Plots - 42x30 Arch E1</fullName>
+                <default>false</default>
+                <label>Plots - 42x30 Arch E1</label>
+            </value>
+            <value>
+                <fullName>Printing B&amp;W - 11x17</fullName>
+                <default>false</default>
+                <label>Printing B&amp;W - 11x17</label>
+            </value>
+            <value>
+                <fullName>Printing B&amp;W - 12x18</fullName>
+                <default>false</default>
+                <label>Printing B&amp;W - 12x18</label>
+            </value>
+            <value>
+                <fullName>Printing B&amp;W - 8.5x11</fullName>
+                <default>false</default>
+                <label>Printing B&amp;W - 8.5x11</label>
+            </value>
+            <value>
+                <fullName>Printing B&amp;W - Legal</fullName>
+                <default>false</default>
+                <label>Printing B&amp;W - Legal</label>
+            </value>
+            <value>
+                <fullName>Printing Color - 11x17</fullName>
+                <default>false</default>
+                <label>Printing Color - 11x17</label>
+            </value>
+            <value>
+                <fullName>Printing Color - 12x18</fullName>
+                <default>false</default>
+                <label>Printing Color - 12x18</label>
+            </value>
+            <value>
+                <fullName>Printing Color - 8.5x11</fullName>
+                <default>false</default>
+                <label>Printing Color - 8.5x11</label>
+            </value>
+            <value>
+                <fullName>Printing Color - Legal</fullName>
+                <default>false</default>
+                <label>Printing Color - Legal</label>
+            </value>
+            <value>
+                <fullName>Travel - Airfair</fullName>
+                <default>false</default>
+                <label>Travel - Airfair</label>
+            </value>
+            <value>
+                <fullName>Travel - Hotel Cost</fullName>
+                <default>false</default>
+                <label>Travel - Hotel Cost</label>
+            </value>
+            <value>
+                <fullName>Travel - Meal</fullName>
+                <default>false</default>
+                <label>Travel - Meal</label>
+            </value>
+            <value>
+                <fullName>Mileage</fullName>
+                <default>false</default>
+                <label>Mileage</label>
+            </value>
+            <value>
+                <fullName>Courier</fullName>
+                <default>false</default>
+                <label>Courier</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

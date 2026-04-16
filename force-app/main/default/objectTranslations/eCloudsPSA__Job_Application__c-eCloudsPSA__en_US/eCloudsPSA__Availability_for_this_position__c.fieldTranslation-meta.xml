@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Availability for this position --></label>
+    <name>eCloudsPSA__Availability_for_this_position__c</name>
+    <picklistValues>
+        <masterLabel>Full time - 40 hours</masterLabel>
+        <translation><!-- Full time - 40 hours --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Part time 0-10 hours</masterLabel>
+        <translation><!-- Part time 0-10 hours --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Part time 10-20 hours</masterLabel>
+        <translation><!-- Part time 10-20 hours --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Part time 20-30 hours</masterLabel>
+        <translation><!-- Part time 20-30 hours --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Part time 30-40 hours</masterLabel>
+        <translation><!-- Part time 30-40 hours --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

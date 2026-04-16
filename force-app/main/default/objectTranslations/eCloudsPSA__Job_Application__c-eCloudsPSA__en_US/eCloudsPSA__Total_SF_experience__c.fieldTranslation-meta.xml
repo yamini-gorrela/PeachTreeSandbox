@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Total SF experience --></label>
+    <name>eCloudsPSA__Total_SF_experience__c</name>
+    <picklistValues>
+        <masterLabel>0-2 years</masterLabel>
+        <translation><!-- 0-2 years --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>10+ years</masterLabel>
+        <translation><!-- 10+ years --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>2-5 years</masterLabel>
+        <translation><!-- 2-5 years --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>5-10 years</masterLabel>
+        <translation><!-- 5-10 years --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used in conjunction with the Type and Subtype 1 fields to further classify GL Accounts in reports. This pick list is dependent on Subtype 1. --></help>
+    <label><!-- Sub Type 2 --></label>
+    <name>AcctSeed__Sub_Type_2__c</name>
+    <picklistValues>
+        <masterLabel>3rd Party Developer Fees</masterLabel>
+        <translation><!-- 3rd Party Developer Fees --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accounting</masterLabel>
+        <translation><!-- Accounting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accounts Payable</masterLabel>
+        <translation><!-- Accounts Payable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accounts Receivable</masterLabel>
+        <translation><!-- Accounts Receivable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accrued Expenses</masterLabel>
+        <translation><!-- Accrued Expenses --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Advertising</masterLabel>
+        <translation><!-- Advertising --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bank Fees &amp; Service Charges</masterLabel>
+        <translation><!-- Bank Fees &amp; Service Charges --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Benefits</masterLabel>
+        <translation><!-- Benefits --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>CPA/Tax Advisory &amp; Accounting Fees</masterLabel>
+        <translation><!-- CPA/Tax Advisory &amp; Accounting Fees --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash</masterLabel>
+        <translation><!-- Cash --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash &amp; Cash Equivalents</masterLabel>
+        <translation><!-- Cash &amp; Cash Equivalents --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construction Loan Fees</masterLabel>
+        <translation><!-- Construction Loan Fees --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Construction in Progress (Non-Project)</masterLabel>
+        <translation><!-- Construction in Progress (Non-Project) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Contributed Capital</masterLabel>
+        <translation><!-- Contributed Capital --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Current Assets</masterLabel>
+        <translation><!-- Current Assets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Current Liabilities</masterLabel>
+        <translation><!-- Current Liabilities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deferred Tax Asset</masterLabel>
+        <translation><!-- Deferred Tax Asset --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deferred Tax Asset SPV</masterLabel>
+        <translation><!-- Deferred Tax Asset SPV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Depreciation (Non-Project)</masterLabel>
+        <translation><!-- Depreciation (Non-Project) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Discovery &amp; Development</masterLabel>
+        <translation><!-- Discovery &amp; Development --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Distributions</masterLabel>
+        <translation><!-- Distributions --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>EPC</masterLabel>
+        <translation><!-- EPC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Equity</masterLabel>
+        <translation><!-- Equity --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Executive Benefits</masterLabel>
+        <translation><!-- Executive Benefits --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Financing</masterLabel>
+        <translation><!-- Financing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Financing SPV</masterLabel>
+        <translation><!-- Financing SPV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fixed Assets</masterLabel>
+        <translation><!-- Fixed Assets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fixed Assets (Non-Project)</masterLabel>
+        <translation><!-- Fixed Assets (Non-Project) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Human Resources</masterLabel>
+        <translation><!-- Human Resources --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Insurance</masterLabel>
+        <translation><!-- Insurance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Interconnection</masterLabel>
+        <translation><!-- Interconnection --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Interest Income SPV</masterLabel>
+        <translation><!-- Interest Income SPV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Inventory (Non-Project)</masterLabel>
+        <translation><!-- Inventory (Non-Project) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Labor</masterLabel>
+        <translation><!-- Labor --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Land</masterLabel>
+        <translation><!-- Land --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Legal &amp; Professional</masterLabel>
+        <translation><!-- Legal &amp; Professional --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Legal Service Fees</masterLabel>
+        <translation><!-- Legal Service Fees --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Long Term Assets</masterLabel>
+        <translation><!-- Long Term Assets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Long Term Liabilities</masterLabel>
+        <translation><!-- Long Term Liabilities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Long Term Notes Payable</masterLabel>
+        <translation><!-- Long Term Notes Payable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marketing Events</masterLabel>
+        <translation><!-- Marketing Events --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Materials</masterLabel>
+        <translation><!-- Materials --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>One Time Revenue</masterLabel>
+        <translation><!-- One Time Revenue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Opex</masterLabel>
+        <translation><!-- Opex --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Assets</masterLabel>
+        <translation><!-- Other Assets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Liabilities</masterLabel>
+        <translation><!-- Other Liabilities --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Misc Business Exp</masterLabel>
+        <translation><!-- Other Misc Business Exp --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other SE</masterLabel>
+        <translation><!-- Other SE --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Overhead</masterLabel>
+        <translation><!-- Overhead --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payroll</masterLabel>
+        <translation><!-- Payroll --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payroll Taxes</masterLabel>
+        <translation><!-- Payroll Taxes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Permanent Loan Fees</masterLabel>
+        <translation><!-- Permanent Loan Fees --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Family 1</masterLabel>
+        <translation><!-- Product Family 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Family 2</masterLabel>
+        <translation><!-- Product Family 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Product Family 3</masterLabel>
+        <translation><!-- Product Family 3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recurring Revenue - Performance</masterLabel>
+        <translation><!-- Recurring Revenue - Performance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recurring Revenue - Services</masterLabel>
+        <translation><!-- Recurring Revenue - Services --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rent</masterLabel>
+        <translation><!-- Rent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Restricted Cash</masterLabel>
+        <translation><!-- Restricted Cash --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Retained Earnings</masterLabel>
+        <translation><!-- Retained Earnings --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salary &amp; Wages</masterLabel>
+        <translation><!-- Salary &amp; Wages --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sales Travel</masterLabel>
+        <translation><!-- Sales Travel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service Family 1</masterLabel>
+        <translation><!-- Service Family 1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service Family 2</masterLabel>
+        <translation><!-- Service Family 2 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Service Family 3</masterLabel>
+        <translation><!-- Service Family 3 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Short Term Notes Payable</masterLabel>
+        <translation><!-- Short Term Notes Payable --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Short Term Notes Payable SPV</masterLabel>
+        <translation><!-- Short Term Notes Payable SPV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Software</masterLabel>
+        <translation><!-- Software --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Software &amp; Apps</masterLabel>
+        <translation><!-- Software &amp; Apps --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stock</masterLabel>
+        <translation><!-- Stock --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tax Equity Fees</masterLabel>
+        <translation><!-- Tax Equity Fees --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Taxes</masterLabel>
+        <translation><!-- Taxes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Taxes SPV</masterLabel>
+        <translation><!-- Taxes SPV --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transaction Expenses</masterLabel>
+        <translation><!-- Transaction Expenses --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Travel</masterLabel>
+        <translation><!-- Travel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Utilities</masterLabel>
+        <translation><!-- Utilities --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

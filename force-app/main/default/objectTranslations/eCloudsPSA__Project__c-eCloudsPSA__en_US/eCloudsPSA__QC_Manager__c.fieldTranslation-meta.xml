@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- QC Manager --></label>
+    <name>eCloudsPSA__QC_Manager__c</name>
+    <relationshipLabel><!-- eProjects (QC Manager) --></relationshipLabel>
+</CustomFieldTranslation>

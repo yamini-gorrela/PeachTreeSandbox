@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AcctSeed__Billing_Cash_Receipt__c.Activities$Subject</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Billing_Cash_Receipt__c.Activities$Description</field>
+    </columns>
+    <description>Exception report of the Billing Cash Receipt that failed to delete linked Cash Receipts and Billings during the deletion job for archived source records.</description>
+    <filter>
+        <criteriaItems>
+            <column>AcctSeed__Billing_Cash_Receipt__c.Activities$Subject</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>Could not delete</value>
+        </criteriaItems>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <field>AcctSeed__Billing_Cash_Receipt__c.Activities$ActivityDate</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AcctSeed__Billing_Cash_Receipt__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Exceptions: BCR Deletion Job</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AcctSeed__Billing_Cash_Receipts_with_Activities__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>false</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AcctSeed__Billing_Cash_Receipt__c$AcctSeed__Applied_Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

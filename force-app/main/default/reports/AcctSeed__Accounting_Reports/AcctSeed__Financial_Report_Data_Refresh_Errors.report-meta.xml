@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AcctSeed__Financial_Report_Category__c.Activities$Subject</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Financial_Report_Category__c.Activities$Description</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Financial_Report_Category__c$AcctSeed__Last_Refresh_Date__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Financial_Report_Category__c$AcctSeed__Last_Refresh_Status__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Financial_Report_Category__c$AcctSeed__Last_Refresh_Started_Date__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Financial_Report_Category__c$AcctSeed__Type__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Financial_Report_Category__c.Activities$CreatedDate</field>
+    </columns>
+    <description>Exception report of any Financial Report Data Refresh errors</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AcctSeed__Financial_Report_Category__c.Activities$AcctSeed__Automated_Job_Result__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <field>AcctSeed__Financial_Report_Category__c.Activities$ActivityDate</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AcctSeed__Financial_Report_Category__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Financial Report Data Refresh Errors</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AcctSeed__Financial_Report_Categories_With_Activities__c</reportType>
+    <scope>user</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AcctSeed__Financial_Report_Category__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CURRENT</interval>
+    </timeFrameFilter>
+</Report>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The last date a billing was created. --></help>
+    <label><!-- Last Billing Date --></label>
+    <name>AcctSeed__Last_Billing_Date__c</name>
+</CustomFieldTranslation>

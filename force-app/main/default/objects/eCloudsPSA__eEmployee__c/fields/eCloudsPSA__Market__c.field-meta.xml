@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Market__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Market</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Scandinavian Sales</fullName>
+                <default>false</default>
+                <label>Scandinavian Sales</label>
+            </value>
+            <value>
+                <fullName>London sales</fullName>
+                <default>false</default>
+                <label>London sales</label>
+            </value>
+            <value>
+                <fullName>USA</fullName>
+                <default>false</default>
+                <label>USA</label>
+            </value>
+            <value>
+                <fullName>Other Markets</fullName>
+                <default>false</default>
+                <label>Other Markets</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

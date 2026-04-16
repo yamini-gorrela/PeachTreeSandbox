@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__COR_Sub_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>COR-Sub Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>eCloudsPSA__COR_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Additional scope for existing Line item</fullName>
+                <default>false</default>
+                <label>Additional scope for existing Line item</label>
+            </value>
+            <value>
+                <fullName>New Feature/New Task</fullName>
+                <default>false</default>
+                <label>New Feature/New Task</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>On Going Build</controllingFieldValue>
+            <valueName>Additional scope for existing Line item</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>On Going Build</controllingFieldValue>
+            <valueName>New Feature/New Task</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

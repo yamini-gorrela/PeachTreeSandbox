@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Indicated if the Billing record has been emailed to the billing contact or not. --></help>
+    <label><!-- PDF Email Status --></label>
+    <name>AcctSeed__PDF_Email_Status__c</name>
+    <picklistValues>
+        <masterLabel>Sent</masterLabel>
+        <translation><!-- Sent --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Unsent</masterLabel>
+        <translation><!-- Unsent --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

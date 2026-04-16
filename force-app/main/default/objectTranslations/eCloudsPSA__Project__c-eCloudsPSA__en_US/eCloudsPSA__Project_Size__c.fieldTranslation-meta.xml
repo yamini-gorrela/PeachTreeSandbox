@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Project Size --></label>
+    <name>eCloudsPSA__Project_Size__c</name>
+    <picklistValues>
+        <masterLabel>Large Project (200-500)</masterLabel>
+        <translation><!-- Large Project (200-500) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Managed Service Large (ongoing)</masterLabel>
+        <translation><!-- Managed Service Large (ongoing) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Managed Service Small (ongoing)</masterLabel>
+        <translation><!-- Managed Service Small (ongoing) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mega Project (500+)</masterLabel>
+        <translation><!-- Mega Project (500+) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>QuickStart (20-80 hours)</masterLabel>
+        <translation><!-- QuickStart (20-80 hours) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Standard Project (80-200)</masterLabel>
+        <translation><!-- Standard Project (80-200) --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

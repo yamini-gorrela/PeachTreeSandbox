@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Font__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Font</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>IBM Plex Sans</fullName>
+                <default>true</default>
+                <label>IBM Plex Sans</label>
+            </value>
+            <value>
+                <fullName>Arial</fullName>
+                <default>false</default>
+                <label>Arial</label>
+            </value>
+            <value>
+                <fullName>Helvetica</fullName>
+                <default>false</default>
+                <label>Helvetica</label>
+            </value>
+            <value>
+                <fullName>Helvetica Neue</fullName>
+                <default>false</default>
+                <label>Helvetica Neue</label>
+            </value>
+            <value>
+                <fullName>Calibri</fullName>
+                <default>false</default>
+                <label>Calibri</label>
+            </value>
+            <value>
+                <fullName>Segoe UI</fullName>
+                <default>false</default>
+                <label>Segoe UI</label>
+            </value>
+            <value>
+                <fullName>Tahoma</fullName>
+                <default>false</default>
+                <label>Tahoma</label>
+            </value>
+            <value>
+                <fullName>Verdana</fullName>
+                <default>false</default>
+                <label>Verdana</label>
+            </value>
+            <value>
+                <fullName>Geneva</fullName>
+                <default>false</default>
+                <label>Geneva</label>
+            </value>
+            <value>
+                <fullName>Lucida Grande</fullName>
+                <default>false</default>
+                <label>Lucida Grande</label>
+            </value>
+            <value>
+                <fullName>Trebuchet MS</fullName>
+                <default>false</default>
+                <label>Trebuchet MS</label>
+            </value>
+            <value>
+                <fullName>Arial Black</fullName>
+                <default>false</default>
+                <label>Arial Black</label>
+            </value>
+            <value>
+                <fullName>Impact</fullName>
+                <default>false</default>
+                <label>Impact</label>
+            </value>
+            <value>
+                <fullName>Franklin Gothic Medium</fullName>
+                <default>false</default>
+                <label>Franklin Gothic Medium</label>
+            </value>
+            <value>
+                <fullName>sans-serif</fullName>
+                <default>false</default>
+                <label>sans-serif</label>
+            </value>
+            <value>
+                <fullName>Courier New</fullName>
+                <default>false</default>
+                <label>Courier New</label>
+            </value>
+            <value>
+                <fullName>Courier</fullName>
+                <default>false</default>
+                <label>Courier</label>
+            </value>
+            <value>
+                <fullName>Consolas</fullName>
+                <default>false</default>
+                <label>Consolas</label>
+            </value>
+            <value>
+                <fullName>Monaco</fullName>
+                <default>false</default>
+                <label>Monaco</label>
+            </value>
+            <value>
+                <fullName>Lucida Console</fullName>
+                <default>false</default>
+                <label>Lucida Console</label>
+            </value>
+            <value>
+                <fullName>Menlo</fullName>
+                <default>false</default>
+                <label>Menlo</label>
+            </value>
+            <value>
+                <fullName>monospace</fullName>
+                <default>false</default>
+                <label>monospace</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

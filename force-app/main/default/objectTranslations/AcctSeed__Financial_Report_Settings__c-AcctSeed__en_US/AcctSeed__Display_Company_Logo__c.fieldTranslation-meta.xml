@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- When checked, the company logo will be displayed on reports --></help>
+    <label><!-- Display Company Logo --></label>
+    <name>AcctSeed__Display_Company_Logo__c</name>
+</CustomFieldTranslation>

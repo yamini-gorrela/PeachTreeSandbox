@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Related Customer or Vendor --></help>
+    <label><!-- Account --></label>
+    <name>AcctSeed__Account2__c</name>
+    <relationshipLabel><!-- Amortization Entries --></relationshipLabel>
+</CustomFieldTranslation>

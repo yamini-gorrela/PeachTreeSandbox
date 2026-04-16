@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Shows default 1099 box set on the account or contact if a payee is marked as a 1099 vendor. --></help>
+    <label><!-- Default 1099 Box --></label>
+    <name>AcctSeed__Default_1099_Box__c</name>
+</CustomFieldTranslation>

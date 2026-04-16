@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The Payment Services Type on the associated vendor. This is how the vendor will be paid if the cash disbursement’s Type is set to Payment Services. --></help>
+    <label><!-- Vendor Payment Services Type --></label>
+    <name>AcctSeed__Vendor_Payment_Services_Type__c</name>
+</CustomFieldTranslation>

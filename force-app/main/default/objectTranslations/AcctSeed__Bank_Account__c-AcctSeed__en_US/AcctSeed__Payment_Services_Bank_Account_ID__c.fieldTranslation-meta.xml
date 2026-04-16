@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This ID is required for Payment Services processing. Refer to onboarding documentation for the specific ID that should be entered here. --></help>
+    <label><!-- Payment Services Bank Account ID --></label>
+    <name>AcctSeed__Payment_Services_Bank_Account_ID__c</name>
+</CustomFieldTranslation>

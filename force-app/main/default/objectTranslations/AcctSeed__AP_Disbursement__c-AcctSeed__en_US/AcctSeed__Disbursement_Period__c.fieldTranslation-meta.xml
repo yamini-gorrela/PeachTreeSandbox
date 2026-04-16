@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Accounting Period of Cash Disbursement --></help>
+    <label><!-- Disbursement Period --></label>
+    <name>AcctSeed__Disbursement_Period__c</name>
+</CustomFieldTranslation>

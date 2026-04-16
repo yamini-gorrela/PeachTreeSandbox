@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select payment processor. --></help>
+    <label><!-- Type --></label>
+    <name>AcctSeed__Type__c</name>
+    <picklistValues>
+        <masterLabel>Edenred</masterLabel>
+        <translation><!-- Edenred --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Repay</masterLabel>
+        <translation><!-- Repay --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sola</masterLabel>
+        <translation><!-- Sola --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Stripe</masterLabel>
+        <translation><!-- Stripe --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

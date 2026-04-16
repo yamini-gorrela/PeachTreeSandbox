@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Availability_for_this_position__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Availability for this position</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Part time 0-10 hours</fullName>
+                <default>false</default>
+                <label>Part time 0-10 hours</label>
+            </value>
+            <value>
+                <fullName>Part time 10-20 hours</fullName>
+                <default>false</default>
+                <label>Part time 10-20 hours</label>
+            </value>
+            <value>
+                <fullName>Part time 20-30 hours</fullName>
+                <default>false</default>
+                <label>Part time 20-30 hours</label>
+            </value>
+            <value>
+                <fullName>Part time 30-40 hours</fullName>
+                <default>false</default>
+                <label>Part time 30-40 hours</label>
+            </value>
+            <value>
+                <fullName>Full time - 40 hours</fullName>
+                <default>false</default>
+                <label>Full time - 40 hours</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

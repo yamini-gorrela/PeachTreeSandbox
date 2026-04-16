@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The applied date the billing was fully paid. --></help>
+    <label><!-- Paid Date --></label>
+    <name>AcctSeed__Paid_Date__c</name>
+</CustomFieldTranslation>

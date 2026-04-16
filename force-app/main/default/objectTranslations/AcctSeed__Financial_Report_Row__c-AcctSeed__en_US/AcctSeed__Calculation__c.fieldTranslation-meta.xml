@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used to add, subtract, multiply or divide columns. --></help>
+    <label><!-- Calculation --></label>
+    <name>AcctSeed__Calculation__c</name>
+</CustomFieldTranslation>

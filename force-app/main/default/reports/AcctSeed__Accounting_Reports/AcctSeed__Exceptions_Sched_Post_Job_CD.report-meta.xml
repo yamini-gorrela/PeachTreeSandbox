@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c.Activities$Subject</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c.Activities$Description</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c$AcctSeed__Payee__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AcctSeed__Cash_Disbursement__c$AcctSeed__Amount__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c$AcctSeed__Accounting_Period__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c$AcctSeed__Disbursement_Date__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c$AcctSeed__Type__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c$AcctSeed__Payment_Status__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c$AcctSeed__Status__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c$AcctSeed__Ledger__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Disbursement__c.Activities$CreatedDate</field>
+    </columns>
+    <description>Exception report of Cash Disbursements that failed to Post during the Scheduled Post job and CDs that did not post/unpost for asynchronous batch post/unpost jobs.</description>
+    <filter>
+        <booleanFilter>1 OR 2</booleanFilter>
+        <criteriaItems>
+            <column>AcctSeed__Cash_Disbursement__c.Activities$Subject</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>Error: Could not post the record</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AcctSeed__Cash_Disbursement__c.Activities$Subject</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>Error: Could not unpost the record</value>
+        </criteriaItems>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AcctSeed__Cash_Disbursement__c.Activities$AcctSeed__Automated_Job_Result__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <field>AcctSeed__Cash_Disbursement__c.Activities$ActivityDate</field>
+        <sortOrder>Desc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AcctSeed__Cash_Disbursement__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Exceptions: Sched/Async Post Unpost - CD</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>AcctSeed__Cash_Disbursements_with_Activities__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>false</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <sortColumn>AcctSeed__Cash_Disbursement__c.Activities$CreatedDate</sortColumn>
+    <sortOrder>Desc</sortOrder>
+    <timeFrameFilter>
+        <dateColumn>AcctSeed__Cash_Disbursement__c$AcctSeed__Cleared_Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

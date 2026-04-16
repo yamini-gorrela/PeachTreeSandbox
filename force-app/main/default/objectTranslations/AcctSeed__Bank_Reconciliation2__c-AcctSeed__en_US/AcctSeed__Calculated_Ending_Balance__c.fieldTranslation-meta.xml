@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If bank, calculated as beginning balance + cleared deposits bank - cleared payments. If credit card, calculated as beginning balance - cleared payments + cleared charges. --></help>
+    <label><!-- Cleared Balance --></label>
+    <name>AcctSeed__Calculated_Ending_Balance__c</name>
+</CustomFieldTranslation>

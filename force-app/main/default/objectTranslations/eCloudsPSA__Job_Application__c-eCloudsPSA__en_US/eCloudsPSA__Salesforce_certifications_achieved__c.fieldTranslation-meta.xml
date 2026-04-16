@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Salesforce Certifications Achieved --></label>
+    <name>eCloudsPSA__Salesforce_certifications_achieved__c</name>
+    <picklistValues>
+        <masterLabel>Salesforce Administrator</masterLabel>
+        <translation><!-- Salesforce Administrator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Advanced Administrator</masterLabel>
+        <translation><!-- Salesforce Advanced Administrator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Application Architect</masterLabel>
+        <translation><!-- Salesforce Application Architect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce B2B Solution Architect</masterLabel>
+        <translation><!-- Salesforce B2B Solution Architect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce B2C Commerce Architect</masterLabel>
+        <translation><!-- Salesforce B2C Commerce Architect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce B2C Commerce Developer</masterLabel>
+        <translation><!-- Salesforce B2C Commerce Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce B2C Solution Architect</masterLabel>
+        <translation><!-- Salesforce B2C Solution Architect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce CPQ Specialist</masterLabel>
+        <translation><!-- Salesforce CPQ Specialist --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Heroku Architecture Designer</masterLabel>
+        <translation><!-- Salesforce Heroku Architecture Designer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Industries CPQ Developer</masterLabel>
+        <translation><!-- Salesforce Industries CPQ Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce JavaScript Developer I</masterLabel>
+        <translation><!-- Salesforce JavaScript Developer I --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Marketing Cloud Administrator</masterLabel>
+        <translation><!-- Salesforce Marketing Cloud Administrator --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Marketing Cloud Consultant</masterLabel>
+        <translation><!-- Salesforce Marketing Cloud Consultant --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Marketing Cloud Developer</masterLabel>
+        <translation><!-- Salesforce Marketing Cloud Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Marketing Cloud Email Special</masterLabel>
+        <translation><!-- Salesforce Marketing Cloud Email Special --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce OmniStudio Developer</masterLabel>
+        <translation><!-- Salesforce OmniStudio Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Platform App Builder</masterLabel>
+        <translation><!-- Salesforce Platform App Builder --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Platform Developer I</masterLabel>
+        <translation><!-- Salesforce Platform Developer I --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Platform Developer II</masterLabel>
+        <translation><!-- Salesforce Platform Developer II --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce System Architect</masterLabel>
+        <translation><!-- Salesforce System Architect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salesforce Technical Architect</masterLabel>
+        <translation><!-- Salesforce Technical Architect --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

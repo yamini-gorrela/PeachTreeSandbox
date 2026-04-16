@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Construction --></label>
+    <name>eCloudsPSA__Construction__c</name>
+    <picklistValues>
+        <masterLabel>Addition</masterLabel>
+        <translation><!-- Addition --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New</masterLabel>
+        <translation><!-- New --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Renovation/Retrofit</masterLabel>
+        <translation><!-- Renovation/Retrofit --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Seismic</masterLabel>
+        <translation><!-- Seismic --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

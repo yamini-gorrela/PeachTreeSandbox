@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Informational field only to note date journal is created. --></help>
+    <label><!-- Journal Date --></label>
+    <name>AcctSeed__Journal_Date__c</name>
+</CustomFieldTranslation>

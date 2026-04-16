@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If &apos;Payable&apos; is selected, then the Source field on Cash Disbursements created from the &apos;Pay&apos; or &apos;Pay Batch&apos; will be set to &apos;Payable&apos;. If &apos;Manual&apos; is selected, then the Source field on CDs created from the &apos;Pay&apos; or &apos;Pay Batch&apos; will be set to &apos;Manual&apos; and the &apos;reverse apply&apos; behavior will be invoked. Refer to the Knowledge Base article &quot;Create a Manual Cash Disbursement&quot; for more information on the &quot;reverse apply&quot; behavior for CDs where the Source field = Manual. --></help>
+    <label><!-- CD Source for Accrual Ledgers --></label>
+    <name>AcctSeed__Cash_Disbursement_Source__c</name>
+    <picklistValues>
+        <masterLabel>Manual</masterLabel>
+        <translation><!-- Manual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Payable</masterLabel>
+        <translation><!-- Payable --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

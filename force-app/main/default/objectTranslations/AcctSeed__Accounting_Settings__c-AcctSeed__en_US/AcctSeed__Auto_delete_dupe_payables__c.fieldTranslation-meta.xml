@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- When toggled “On”, after scanning the vendor invoice if it is a duplicate, the Payable will be deleted. --></help>
+    <label><!-- Auto-delete duplicate vendor invoices --></label>
+    <name>AcctSeed__Auto_delete_dupe_payables__c</name>
+</CustomFieldTranslation>

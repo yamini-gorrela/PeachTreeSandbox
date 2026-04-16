@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Indicates the amount applied from a single or multiple credit memos. --></help>
+    <label><!-- Credit Memo Applied Amount --></label>
+    <name>AcctSeed__Credit_Memo_Applied_Amount__c</name>
+</CustomFieldTranslation>

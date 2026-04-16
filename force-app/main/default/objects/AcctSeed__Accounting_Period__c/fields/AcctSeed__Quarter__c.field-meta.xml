@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Quarter__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The accounting quarter. For example, if the Accounting Period is YYYY-01, YYYY-02, or YYYY-03, this field will notate YYYY-Q1.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The accounting quarter. For example, if the Accounting Period is YYYY-01, YYYY-02, or YYYY-03, this field will notate YYYY-Q1.</inlineHelpText>
+    <label>Quarter</label>
+    <length>7</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

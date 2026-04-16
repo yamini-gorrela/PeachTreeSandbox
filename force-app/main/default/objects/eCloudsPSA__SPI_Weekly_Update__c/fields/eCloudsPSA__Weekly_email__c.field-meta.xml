@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Weekly_email__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Weekly email update to be scheduled for send out at 10 am Friday morning</description>
+    <inlineHelpText>Weekly email update to be scheduled for send out at 10 am Friday morning</inlineHelpText>
+    <label>Draft email for Friday am</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

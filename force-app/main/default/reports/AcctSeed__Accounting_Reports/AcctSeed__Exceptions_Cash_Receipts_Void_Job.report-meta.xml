@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AcctSeed__Cash_Receipt__c$AcctSeed__Amount__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Receipt__c$AcctSeed__Account__c</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Receipt__c.Activities$Subject</field>
+    </columns>
+    <columns>
+        <field>AcctSeed__Cash_Receipt__c.Activities$Description</field>
+    </columns>
+    <description>Exception report of the Cash Receipts that failed to void during the void job</description>
+    <filter>
+        <criteriaItems>
+            <column>AcctSeed__Cash_Receipt__c.Activities$Subject</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>Error: Could not Void Cash Receipt</value>
+        </criteriaItems>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <field>AcctSeed__Cash_Receipt__c.Activities$ActivityDate</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AcctSeed__Cash_Receipt__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Exceptions: Cash Receipts – Void</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AcctSeed__Cash_Receipts_with_Activities__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AcctSeed__Cash_Receipt__c$AcctSeed__Cleared_Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

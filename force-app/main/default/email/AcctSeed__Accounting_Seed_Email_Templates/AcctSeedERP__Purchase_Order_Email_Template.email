@@ -1,0 +1,6 @@
+{!Contact.Name},
+
+Attached please find our purchase order #{!AcctSeedERP__Purchase_Order__c.Name} dated {!AcctSeedERP__Purchase_Order__c.AcctSeedERP__Order_Date__c}. 
+The current amount on this purchase order is {!AcctSeedERP__Purchase_Order__c.AcctSeedERP__Total__c} 
+
+Thank you for your business.

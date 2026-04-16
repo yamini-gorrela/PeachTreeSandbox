@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Last date the vendor record has been synced with Payment Services. --></help>
+    <label><!-- Last Payment Services Sync Date --></label>
+    <name>AcctSeed__Last_Payment_Services_Sync_Date__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__TE_Category__c</fullName>
+    <deprecated>false</deprecated>
+    <label>TE Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Billable</fullName>
+                <default>false</default>
+                <label>Billable</label>
+            </value>
+            <value>
+                <fullName>Investment</fullName>
+                <default>false</default>
+                <label>Investment</label>
+            </value>
+            <value>
+                <fullName>Non billable</fullName>
+                <default>false</default>
+                <label>Non billable</label>
+            </value>
+            <value>
+                <fullName>Learning</fullName>
+                <default>false</default>
+                <label>Learning</label>
+            </value>
+            <value>
+                <fullName>Overhead</fullName>
+                <default>false</default>
+                <label>Overhead</label>
+            </value>
+            <value>
+                <fullName>Billable - Enterprise</fullName>
+                <default>false</default>
+                <label>Billable - Enterprise</label>
+            </value>
+            <value>
+                <fullName>Billable investment</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Billable investment</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

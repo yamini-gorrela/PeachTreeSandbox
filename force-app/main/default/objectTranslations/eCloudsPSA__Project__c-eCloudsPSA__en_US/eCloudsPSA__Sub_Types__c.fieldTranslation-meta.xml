@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub-Types --></label>
+    <name>eCloudsPSA__Sub_Types__c</name>
+    <picklistValues>
+        <masterLabel>Article</masterLabel>
+        <translation><!-- Article --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Client Content</masterLabel>
+        <translation><!-- Client Content --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Infographic</masterLabel>
+        <translation><!-- Infographic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Interactive</masterLabel>
+        <translation><!-- Interactive --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Key Account</masterLabel>
+        <translation><!-- Key Account --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Marketing</masterLabel>
+        <translation><!-- Marketing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Questline Content</masterLabel>
+        <translation><!-- Questline Content --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Residential</masterLabel>
+        <translation><!-- Residential --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Small Business</masterLabel>
+        <translation><!-- Small Business --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Video</masterLabel>
+        <translation><!-- Video --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

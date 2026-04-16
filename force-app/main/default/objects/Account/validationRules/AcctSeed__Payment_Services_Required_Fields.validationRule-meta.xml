@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Payment_Services_Required_Fields</fullName>
+    <active>false</active>
+    <description>Payment Services Type, AP Remittance Email and Billing Address are required when Enable Payment Services is checked</description>
+    <errorConditionFormula>AND(
+    AcctSeed__Enable_Payment_Services__c  == TRUE,
+    OR(
+    ISPICKVAL ( AcctSeed__AS_Pay_Type__c , &quot;&quot;),
+    ISBLANK( AcctSeed__AP_Remittance_Email__c ), 
+    ISBLANK(BillingAddress)
+    )
+    )</errorConditionFormula>
+    <errorMessage>Payment Services Type, AP Remittance Email and Billing Address are required when Enable Payment Services is checked.</errorMessage>
+</ValidationRule>

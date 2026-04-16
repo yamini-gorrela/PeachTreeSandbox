@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Customer__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>Filter - only customer or customer + vendor</description>
+    <inlineHelpText>The Customer that is responsible for payment.</inlineHelpText>
+    <label>Customer</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>Account.AcctSeed__Accounting_Type__c</field>
+            <operation>contains</operation>
+            <value>Customer, Customer and Vendor</value>
+        </filterItems>
+        <filterItems>
+            <field>Account.AcctSeed__Accounting_Active__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Master Billings</relationshipLabel>
+    <relationshipName>Master_Billings</relationshipName>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

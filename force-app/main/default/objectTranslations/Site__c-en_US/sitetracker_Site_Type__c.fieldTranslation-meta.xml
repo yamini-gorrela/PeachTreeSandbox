@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Site Type --></label>
+    <name>sitetracker_Site_Type__c</name>
+    <picklistValues>
+        <masterLabel>EDU</masterLabel>
+        <translation><!-- EDU --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HC</masterLabel>
+        <translation><!-- HC --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>HSP</masterLabel>
+        <translation><!-- HSP --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IND</masterLabel>
+        <translation><!-- IND --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LAB</masterLabel>
+        <translation><!-- LAB --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>LND</masterLabel>
+        <translation><!-- LND --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>MFR</masterLabel>
+        <translation><!-- MFR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>OFF</masterLabel>
+        <translation><!-- OFF --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>RTL</masterLabel>
+        <translation><!-- RTL --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>SPP</masterLabel>
+        <translation><!-- SPP --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

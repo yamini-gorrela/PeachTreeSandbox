@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Internal_Education_Last_Week</fullName>
+    <columns>NAME</columns>
+    <columns>eCloudsPSA__eEmployee__c</columns>
+    <columns>eCloudsPSA__Employee_Weekly_Summary__c</columns>
+    <columns>eCloudsPSA__Week_Start_Date__c</columns>
+    <columns>eCloudsPSA__Trailhead_link__c</columns>
+    <columns>eCloudsPSA__Number_of_Badges__c</columns>
+    <columns>eCloudsPSA__Super_Badges__c</columns>
+    <columns>eCloudsPSA__Certifications__c</columns>
+    <columns>eCloudsPSA__Rank__c</columns>
+    <columns>eCloudsPSA__Starting_Point__c</columns>
+    <columns>eCloudsPSA__Total_Points__c</columns>
+    <columns>eCloudsPSA__Points_Earned__c</columns>
+    <columns>eCloudsPSA__Percentage_Increased__c</columns>
+    <columns>eCloudsPSA__Checked_and_Entered__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>NAME</field>
+        <operation>contains</operation>
+        <value>August-15</value>
+    </filters>
+    <label>Internal Education Last Week</label>
+</ListView>

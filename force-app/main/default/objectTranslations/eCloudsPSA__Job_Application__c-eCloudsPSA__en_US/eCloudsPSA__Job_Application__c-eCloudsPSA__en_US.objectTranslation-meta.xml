@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>eJob Application</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>eJob Applications</value>
+    </caseValues>
+    <recordTypes>
+        <label><!-- Hiring ManagerRT --></label>
+        <name>eCloudsPSA__Hiring_ManagerRT</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

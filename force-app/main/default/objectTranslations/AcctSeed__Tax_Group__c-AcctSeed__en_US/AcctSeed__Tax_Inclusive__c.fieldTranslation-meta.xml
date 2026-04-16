@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Applies to the Accounting Seed Native Tax on Header Level Posting orgs only.  When enabled, the combined tax rate for the tax group will be calculated in the Tax Amount. --></help>
+    <label><!-- Tax Inclusive --></label>
+    <name>AcctSeed__Tax_Inclusive__c</name>
+</CustomFieldTranslation>

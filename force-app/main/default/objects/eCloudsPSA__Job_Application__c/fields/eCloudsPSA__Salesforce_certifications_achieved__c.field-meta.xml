@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Salesforce_certifications_achieved__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Salesforce Certifications Achieved</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Salesforce Administrator</fullName>
+                <default>false</default>
+                <label>Salesforce Administrator</label>
+            </value>
+            <value>
+                <fullName>Salesforce Advanced Administrator</fullName>
+                <default>false</default>
+                <label>Salesforce Advanced Administrator</label>
+            </value>
+            <value>
+                <fullName>Salesforce CPQ Specialist</fullName>
+                <default>false</default>
+                <label>Salesforce CPQ Specialist</label>
+            </value>
+            <value>
+                <fullName>Salesforce Marketing Cloud Administrator</fullName>
+                <default>false</default>
+                <label>Salesforce Marketing Cloud Administrator</label>
+            </value>
+            <value>
+                <fullName>Salesforce Platform App Builder</fullName>
+                <default>false</default>
+                <label>Salesforce Platform App Builder</label>
+            </value>
+            <value>
+                <fullName>Salesforce Application Architect</fullName>
+                <default>false</default>
+                <label>Salesforce Application Architect</label>
+            </value>
+            <value>
+                <fullName>Salesforce B2B Solution Architect</fullName>
+                <default>false</default>
+                <label>Salesforce B2B Solution Architect</label>
+            </value>
+            <value>
+                <fullName>Salesforce B2C Solution Architect</fullName>
+                <default>false</default>
+                <label>Salesforce B2C Solution Architect</label>
+            </value>
+            <value>
+                <fullName>Salesforce B2C Commerce Architect</fullName>
+                <default>false</default>
+                <label>Salesforce B2C Commerce Architect</label>
+            </value>
+            <value>
+                <fullName>Salesforce Heroku Architecture Designer</fullName>
+                <default>false</default>
+                <label>Salesforce Heroku Architecture Designer</label>
+            </value>
+            <value>
+                <fullName>Salesforce System Architect</fullName>
+                <default>false</default>
+                <label>Salesforce System Architect</label>
+            </value>
+            <value>
+                <fullName>Salesforce Technical Architect</fullName>
+                <default>false</default>
+                <label>Salesforce Technical Architect</label>
+            </value>
+            <value>
+                <fullName>Salesforce B2C Commerce Developer</fullName>
+                <default>false</default>
+                <label>Salesforce B2C Commerce Developer</label>
+            </value>
+            <value>
+                <fullName>Salesforce Industries CPQ Developer</fullName>
+                <default>false</default>
+                <label>Salesforce Industries CPQ Developer</label>
+            </value>
+            <value>
+                <fullName>Salesforce JavaScript Developer I</fullName>
+                <default>false</default>
+                <label>Salesforce JavaScript Developer I</label>
+            </value>
+            <value>
+                <fullName>Salesforce Marketing Cloud Developer</fullName>
+                <default>false</default>
+                <label>Salesforce Marketing Cloud Developer</label>
+            </value>
+            <value>
+                <fullName>Salesforce OmniStudio Developer</fullName>
+                <default>false</default>
+                <label>Salesforce OmniStudio Developer</label>
+            </value>
+            <value>
+                <fullName>Salesforce Platform Developer I</fullName>
+                <default>false</default>
+                <label>Salesforce Platform Developer I</label>
+            </value>
+            <value>
+                <fullName>Salesforce Platform Developer II</fullName>
+                <default>false</default>
+                <label>Salesforce Platform Developer II</label>
+            </value>
+            <value>
+                <fullName>Salesforce Marketing Cloud Consultant</fullName>
+                <default>false</default>
+                <label>Salesforce Marketing Cloud Consultant</label>
+            </value>
+            <value>
+                <fullName>Salesforce Marketing Cloud Email Special</fullName>
+                <default>false</default>
+                <label>Salesforce Marketing Cloud Email Special</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

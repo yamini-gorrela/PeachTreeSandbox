@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Cash Disbursement</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Cash Disbursements</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Bank Disbursement Search --></label>
+        <name>AcctSeed__Bank_Disbursement_Search</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Pay Batch Screen --></label>
+        <name>AcctSeed__Pay_Batch_Screen</name>
+    </fieldSets>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- A cash disbursement cannot be a negative amount. --></errorMessage>
+        <name>AcctSeed__Cash_Disbursement_must_be_positive</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Cash Disbursement: The GL Accounting Variable must have a Type of &apos;GL Account Variable 3&apos;. --></errorMessage>
+        <name>AcctSeed__GL_Account_Variable_3_Correct_Type</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Cash Disbursement: The GL Accounting Variable must have a Type of &apos;GL Account Variable 4&apos;. --></errorMessage>
+        <name>AcctSeed__GL_Account_Variable_4_Correct_Type</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- A project task is required if a project is selected. --></errorMessage>
+        <name>AcctSeed__Project_Task_Required_With_Project</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- You cannot set the Bank GL Account and the Debit GL Account fields to the same GL Account. --></errorMessage>
+        <name>AcctSeed__SameBankGLAccountAndDebitGLAccount</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Apply --></label>
+        <name>AcctSeed__Apply</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Apply_Unapply --></label>
+        <name>AcctSeed__Apply_Unapply</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_1099_File --></label>
+        <name>AcctSeed__Create_1099_File</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Delete_CD_APDs --></label>
+        <name>AcctSeed__Delete_CD_APDs</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Post --></label>
+        <name>AcctSeed__Post</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Post_Cash_Disbursements --></label>
+        <name>AcctSeed__Post_Cash_Disbursements</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Print_Check --></label>
+        <name>AcctSeed__Print_Check</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Print_Full_Remittance --></label>
+        <name>AcctSeed__Print_Full_Remittance</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Unpost --></label>
+        <name>AcctSeed__Unpost</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Unpost_Cash_Disbursements --></label>
+        <name>AcctSeed__Unpost_Cash_Disbursements</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Update_1099_Info --></label>
+        <name>AcctSeed__Update_1099_Info</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Update_1099_Info_Detail_Page --></label>
+        <name>AcctSeed__Update_1099_Info_Detail_Page</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Void --></label>
+        <name>AcctSeed__Void</name>
+    </webLinks>
+</CustomObjectTranslation>

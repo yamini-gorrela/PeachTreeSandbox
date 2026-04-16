@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Common Area Fuel_01 Tariff ($/therm) --></label>
+    <name>Common_Area_Fuel_01_Tariff_therm__c</name>
+</CustomFieldTranslation>

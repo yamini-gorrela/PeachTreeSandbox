@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Auto_Post_Source_Documents__c</fullName>
+    <defaultValue>true</defaultValue>
+    <deprecated>false</deprecated>
+    <inlineHelpText>When this is enabled Cash Receipts, Billings Cash Receipts, AP Disbursements, Amortization Entries and Inventory Movements will auto-post. If disabled, the records will be created in an “Approved” status and the Scheduled Post Job should be set up to post the records.</inlineHelpText>
+    <label>Auto-Post Source Documents</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

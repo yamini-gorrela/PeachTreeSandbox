@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If the Merchant Download job created 2 journal entries, one for the accrual ledger, and one for the related cash ledger, then the related Journal Entry will be auto-populated here. --></help>
+    <label><!-- Merchant Download JE --></label>
+    <name>AcctSeed__Merchant_Download_JE__c</name>
+    <relationshipLabel><!-- Journal Entries (Merchant Download JE) --></relationshipLabel>
+</CustomFieldTranslation>

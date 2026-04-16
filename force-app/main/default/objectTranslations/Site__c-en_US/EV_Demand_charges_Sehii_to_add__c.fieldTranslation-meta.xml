@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- EV_Demand charges (Sehii to add) --></label>
+    <name>EV_Demand_charges_Sehii_to_add__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The date when Yodlee’s database was last updated with information from the user’s connected bank account. Note: If this date is not updated, FIA credentials or Multi-factor Authentication may need to be refreshed by the user. --></help>
+    <label><!-- Last Refreshed Date --></label>
+    <name>AcctSeed__Last_Refreshed__c</name>
+</CustomFieldTranslation>

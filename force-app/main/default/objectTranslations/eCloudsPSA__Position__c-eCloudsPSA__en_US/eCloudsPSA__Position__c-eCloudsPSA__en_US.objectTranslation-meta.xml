@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>ePosition</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>ePositions</value>
+    </caseValues>
+    <recordTypes>
+        <description><!-- Record type for all IT positions --></description>
+        <label><!-- IT Position --></label>
+        <name>eCloudsPSA__IT_Position</name>
+    </recordTypes>
+    <recordTypes>
+        <description><!-- Record type for all non-IT positions --></description>
+        <label><!-- Standard Position --></label>
+        <name>eCloudsPSA__Standard_Position</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Close Date must be specified when Status is set to &apos;Closed.&apos; --></errorMessage>
+        <name>eCloudsPSA__Close_Date_Rule</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Min Pay cannot exceed Max Pay. --></errorMessage>
+        <name>eCloudsPSA__Min_Pay_Rule</name>
+    </validationRules>
+</CustomObjectTranslation>

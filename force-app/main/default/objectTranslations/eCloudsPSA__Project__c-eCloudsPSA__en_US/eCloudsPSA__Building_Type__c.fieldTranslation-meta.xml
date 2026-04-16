@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Building Type --></label>
+    <name>eCloudsPSA__Building_Type__c</name>
+    <picklistValues>
+        <masterLabel>Commercial (office, retail, restaurant)</masterLabel>
+        <translation><!-- Commercial (office, retail, restaurant) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Community Centre (art, athletic, parks)</masterLabel>
+        <translation><!-- Community Centre (art, athletic, parks) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dealerships</masterLabel>
+        <translation><!-- Dealerships --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Entertainment (hotel, casino, theater)</masterLabel>
+        <translation><!-- Entertainment (hotel, casino, theater) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fire Hall</masterLabel>
+        <translation><!-- Fire Hall --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>High Rise Residential (13+)</masterLabel>
+        <translation><!-- High Rise Residential (13+) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Institutional</masterLabel>
+        <translation><!-- Institutional --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Light Industrial (warehouse, manufacturing)</masterLabel>
+        <translation><!-- Light Industrial (warehouse, manufacturing) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Low Rise Residential (1-6)</masterLabel>
+        <translation><!-- Low Rise Residential (1-6) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mid Rise Residential (7-12)</masterLabel>
+        <translation><!-- Mid Rise Residential (7-12) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Place of Worship</masterLabel>
+        <translation><!-- Place of Worship --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Schools (K - 12)</masterLabel>
+        <translation><!-- Schools (K - 12) --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Single-family</masterLabel>
+        <translation><!-- Single-family --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Social Housing</masterLabel>
+        <translation><!-- Social Housing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Townhouses</masterLabel>
+        <translation><!-- Townhouses --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Transportation</masterLabel>
+        <translation><!-- Transportation --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

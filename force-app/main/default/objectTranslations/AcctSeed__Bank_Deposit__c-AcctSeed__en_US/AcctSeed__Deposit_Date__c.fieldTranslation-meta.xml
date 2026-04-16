@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Date deposit will be recorded by the bank. --></help>
+    <label><!-- Deposit Date --></label>
+    <name>AcctSeed__Deposit_Date__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Alternate contact who received shipment of goods or services. --></help>
+    <label><!-- Shipping Contact --></label>
+    <name>AcctSeed__Shipping_Contact__c</name>
+    <relationshipLabel><!-- Billings (Shipping Contact) --></relationshipLabel>
+</CustomFieldTranslation>

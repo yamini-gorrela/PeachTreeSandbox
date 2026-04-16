@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Accounting  Period</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Accounting Periods</value>
+    </caseValues>
+    <startsWith>Vowel</startsWith>
+    <validationRules>
+        <errorMessage><!-- The Accounting Period must be a numerical value between 1 and 12. --></errorMessage>
+        <name>AcctSeed__Period_between_1_and_12</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Accounting Period: The Start Date cannot be greater than the End Date. --></errorMessage>
+        <name>AcctSeed__Start_Date_Not_Greater_End_Date</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Accounting Periods must be in the format YYYY-MM and must be numerical values. --></errorMessage>
+        <name>AcctSeed__YYYY_MM_Format</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Quarter must be in the format YYYY-Q1, YYYY-Q2, YYYY-Q3, YYYY-Q4. --></errorMessage>
+        <name>AcctSeed__YYYY_QX_Format</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Archive --></label>
+        <name>AcctSeed__Archive</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_Accounting_Periods --></label>
+        <name>AcctSeed__Create_Accounting_Periods</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Delete_Source_Documents --></label>
+        <name>AcctSeed__Delete_Source_Documents</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Refresh_Accounting_Periods --></label>
+        <name>AcctSeed__Refresh_Accounting_Periods</name>
+    </webLinks>
+</CustomObjectTranslation>

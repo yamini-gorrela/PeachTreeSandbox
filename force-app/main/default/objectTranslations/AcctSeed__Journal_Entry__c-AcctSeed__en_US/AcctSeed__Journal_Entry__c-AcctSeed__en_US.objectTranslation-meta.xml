@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Journal Entry</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Journal Entries</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Journal Entry fields to Clone --></label>
+        <name>AcctSeed__Journal_Entry_fields_to_Clone</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- MassAddEditRows --></label>
+        <name>AcctSeed__MassAddEditRows</name>
+    </fieldSets>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Journal Entry: You must enter an Accounting Period. --></errorMessage>
+        <name>AcctSeed__Accounting_Period_Is_Required</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The &apos;Auto-Reverse fields&apos; values cannot be changed once the Journal Entry has been posted. --></errorMessage>
+        <name>AcctSeed__Auto_Reverse_for_Posted_JE</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Unable to set a default - the reversal accounting period does not exist. --></errorMessage>
+        <name>AcctSeed__No_Reversal_Period_for_Auto_Reverse</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The ‘Reverse in this Accounting Period’ cannot be blank when the ‘Auto-Reverse’ checkbox is checked. --></errorMessage>
+        <name>AcctSeed__Reverse_in_this_Accounting_Period_Blank</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Clone_With_Lines --></label>
+        <name>AcctSeed__Clone_With_Lines</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Post --></label>
+        <name>AcctSeed__Post</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Post_Journal_Entries --></label>
+        <name>AcctSeed__Post_Journal_Entries</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Reverse_Clone_With_Lines --></label>
+        <name>AcctSeed__Reverse_Clone_With_Lines</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Unpost --></label>
+        <name>AcctSeed__Unpost</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Unpost_Journal_Entries --></label>
+        <name>AcctSeed__Unpost_Journal_Entries</name>
+    </webLinks>
+</CustomObjectTranslation>

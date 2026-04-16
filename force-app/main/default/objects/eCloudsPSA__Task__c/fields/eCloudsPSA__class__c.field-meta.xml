@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__class__c</fullName>
+    <deprecated>false</deprecated>
+    <label>class</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Ad Hoc,Defect</fullName>
+                <default>false</default>
+                <label>Ad Hoc,Defect</label>
+            </value>
+            <value>
+                <fullName>Rework,Development</fullName>
+                <default>false</default>
+                <label>Rework,Development</label>
+            </value>
+            <value>
+                <fullName>Non-Development</fullName>
+                <default>false</default>
+                <label>Non-Development</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

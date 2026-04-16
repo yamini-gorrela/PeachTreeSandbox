@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Work Time Zone --></label>
+    <name>eCloudsPSA__Work_Time_Zone__c</name>
+    <picklistValues>
+        <masterLabel>Canada - Atlantic Standard Time</masterLabel>
+        <translation><!-- Canada - Atlantic Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canada - Central Standard Time</masterLabel>
+        <translation><!-- Canada - Central Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canada - Eastern Standard Time</masterLabel>
+        <translation><!-- Canada - Eastern Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canada - Mountain Standard Time</masterLabel>
+        <translation><!-- Canada - Mountain Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canada - Newfoundland Standard Time</masterLabel>
+        <translation><!-- Canada - Newfoundland Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Canada - Pacific Standard Time</masterLabel>
+        <translation><!-- Canada - Pacific Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Europe - Central European Summer Time</masterLabel>
+        <translation><!-- Europe - Central European Summer Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>India - India Standard Time</masterLabel>
+        <translation><!-- India - India Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Philippines - Philippine Standard Time</masterLabel>
+        <translation><!-- Philippines - Philippine Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>US - Alaska Standard Time</masterLabel>
+        <translation><!-- US - Alaska Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>US - Central Standard Time</masterLabel>
+        <translation><!-- US - Central Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>US - Eastern Standard Time</masterLabel>
+        <translation><!-- US - Eastern Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>US - Hawaii Standard Time</masterLabel>
+        <translation><!-- US - Hawaii Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>US - Mountain Standard Time</masterLabel>
+        <translation><!-- US - Mountain Standard Time --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>US - Pacific Standard Time</masterLabel>
+        <translation><!-- US - Pacific Standard Time --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

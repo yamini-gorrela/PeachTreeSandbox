@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used to show your own custom text when this option is selected in Header Value 2. --></help>
+    <label><!-- Header 2 Text --></label>
+    <name>AcctSeed__Header_2__c</name>
+</CustomFieldTranslation>

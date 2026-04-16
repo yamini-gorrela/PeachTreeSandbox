@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Used when running comparative periods in a single report. Number of periods before or after period selected when running the report. Zero is the period selected. A negative value will show periods before, a positive value will show periods after. --></help>
+    <label><!-- Offset --></label>
+    <name>AcctSeed__Offset__c</name>
+</CustomFieldTranslation>

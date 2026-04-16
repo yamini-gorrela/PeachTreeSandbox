@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Inbound Inventory Movement</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Inbound Inventory Movements</value>
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Inbound Inventory Movement: You must enter a Credit GL Account. --></errorMessage>
+        <name>AcctSeedERP__Credit_GL_Account_Required</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Inbound Inventory Movement: The Quantity must be greater than equal to 0. --></errorMessage>
+        <name>AcctSeedERP__Quantity_Positive_Value</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Inbound Inventory Movement: You must enter a Type. --></errorMessage>
+        <name>AcctSeedERP__Type_Is_Required</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Inbound Inventory Movement: You must enter the Unit Cost. --></errorMessage>
+        <name>AcctSeedERP__Unit_Cost_Is_Requried</name>
+    </validationRules>
+</CustomObjectTranslation>

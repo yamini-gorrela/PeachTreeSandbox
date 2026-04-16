@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Vendor__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>Name of contracting firm where the employee is hired officially</description>
+    <inlineHelpText>Name of contracting firm where the employee is hired officially</inlineHelpText>
+    <label>Vendor</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>eEmployees</relationshipLabel>
+    <relationshipName>eEmployees</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

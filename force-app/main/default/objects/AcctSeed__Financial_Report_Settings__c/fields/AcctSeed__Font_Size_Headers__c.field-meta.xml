@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Font_Size_Headers__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Font Size Headers Picklist</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AcctSeed__Report_Settings_Font_Sizes</valueSetName>
+    </valueSet>
+</CustomField>

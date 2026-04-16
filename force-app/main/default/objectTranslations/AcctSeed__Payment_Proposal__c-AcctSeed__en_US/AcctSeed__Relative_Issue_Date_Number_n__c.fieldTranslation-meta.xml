@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If the Relative Issue Date requires “n”, enter the number here. --></help>
+    <label><!-- Relative Issue Date Number (n) --></label>
+    <name>AcctSeed__Relative_Issue_Date_Number_n__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Enable this field if the payment processor is Accounts Payable. --></help>
+    <label><!-- AP Payment Processor --></label>
+    <name>AcctSeed__AP_Payment_Processor__c</name>
+</CustomFieldTranslation>

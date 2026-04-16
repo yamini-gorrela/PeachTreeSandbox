@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Custom_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>eCloudsPSA__Potential_Hours__c</fields>
+    <fields>eCloudsPSA__Time_Off_Hours__c</fields>
+    <fields>eCloudsPSA__Week__c</fields>
+    <fields>eCloudsPSA__Time_Logged__c</fields>
+    <fields>eCloudsPSA__Efficiency__c</fields>
+    <label>Custom Compact Layout</label>
+</CompactLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Account_Number_without_Dashes_or_Spaces</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(CONTAINS(AcctSeed__Account_Number__c,&quot; &quot;), CONTAINS(AcctSeed__Account_Number__c,&quot;-&quot;))</errorConditionFormula>
+    <errorMessage>The Account Number cannot contain any dashes or spaces.</errorMessage>
+</ValidationRule>

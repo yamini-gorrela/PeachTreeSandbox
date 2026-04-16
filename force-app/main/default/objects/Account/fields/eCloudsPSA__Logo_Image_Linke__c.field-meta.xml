@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Logo_Image_Linke__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Link to stored logo. Must be stored in Salesforce &quot;Documents&quot; Object to work. Paste internal link and make sure that uploaded logo is set up &quot;active&quot; and &quot;externally available&quot;.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Link to stored logo. Must be stored in Salesforce &quot;Documents&quot; Object to work. Paste internal link and make sure that uploaded logo is set up &quot;active&quot; and &quot;externally available&quot;.</inlineHelpText>
+    <label>Logo Image Linke</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Indicates the status of the enrollment of the ledger with Payment Services. --></help>
+    <label><!-- Payment Services Enrollment Status --></label>
+    <name>AcctSeed__Payment_Services_Enrollment_Status__c</name>
+    <picklistValues>
+        <masterLabel>Active</masterLabel>
+        <translation><!-- Active --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Declined</masterLabel>
+        <translation><!-- Declined --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In Progress</masterLabel>
+        <translation><!-- In Progress --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>In Review</masterLabel>
+        <translation><!-- In Review --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initialized</masterLabel>
+        <translation><!-- Initialized --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Not Enrolled</masterLabel>
+        <translation><!-- Not Enrolled --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pending Customer Signature</masterLabel>
+        <translation><!-- Pending Customer Signature --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Registered</masterLabel>
+        <translation><!-- Registered --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

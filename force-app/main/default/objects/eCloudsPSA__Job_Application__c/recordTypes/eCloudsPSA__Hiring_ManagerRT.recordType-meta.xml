@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Hiring_ManagerRT</fullName>
+    <active>true</active>
+    <label>Hiring ManagerRT</label>
+    <picklistValues>
+        <picklist>eCloudsPSA__Availability_for_this_position__c</picklist>
+        <values>
+            <fullName>Full time - 40 hours</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Part time 0-10 hours</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Part time 10-20 hours</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Part time 20-30 hours</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Part time 30-40 hours</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Current_employment_status__c</picklist>
+        <values>
+            <fullName>Employed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Self-employed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unemployed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Currently_employed_in_any_SF_Consulting__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Currently_working_as_a_part_of_any_agenc__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Desired_Job_Type__c</picklist>
+        <values>
+            <fullName>Full Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Part Time</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__If_selected_for_this_role_are_you_willi__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Picklist__c</picklist>
+        <values>
+            <fullName>Hired</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Phone Screen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review Resume</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Schedule Interviews</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Salesforce_certifications_achieved__c</picklist>
+        <values>
+            <fullName>Salesforce Administrator</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Advanced Administrator</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Application Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce B2B Solution Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce B2C Commerce Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce B2C Commerce Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce B2C Solution Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce CPQ Specialist</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Heroku Architecture Designer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Industries CPQ Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce JavaScript Developer I</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Marketing Cloud Administrator</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Marketing Cloud Consultant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Marketing Cloud Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Marketing Cloud Email Special</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce OmniStudio Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Platform App Builder</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Platform Developer I</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Platform Developer II</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce System Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Salesforce Technical Architect</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Total_SF_experience__c</picklist>
+        <values>
+            <fullName>0-2 years</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10%2B years</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2-5 years</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5-10 years</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Willing_to_travel_to_work_if_required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Work_Availability__c</picklist>
+        <values>
+            <fullName>10-20 hours per week</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20-30 hours per week</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>30-40 hours per week</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Work_Time_Zone__c</picklist>
+        <values>
+            <fullName>Canada - Atlantic Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canada - Central Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canada - Eastern Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canada - Mountain Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canada - Newfoundland Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canada - Pacific Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Europe - Central European Summer Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>India - India Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Philippines - Philippine Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>US - Alaska Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>US - Central Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>US - Eastern Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>US - Hawaii Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>US - Mountain Standard Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>US - Pacific Standard Time</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>eCloudsPSA__Years_of_Experience__c</picklist>
+        <values>
+            <fullName>Up to 2 years</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

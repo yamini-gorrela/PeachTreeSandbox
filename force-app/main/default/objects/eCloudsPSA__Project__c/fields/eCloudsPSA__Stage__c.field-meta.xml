@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Stage__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Initialization</fullName>
+                <default>false</default>
+                <label>Initialization</label>
+            </value>
+            <value>
+                <fullName>Resource Allocation</fullName>
+                <default>false</default>
+                <label>Resource Allocation</label>
+            </value>
+            <value>
+                <fullName>Awating Kick Off</fullName>
+                <default>false</default>
+                <label>Awating Kick Off</label>
+            </value>
+            <value>
+                <fullName>Project Start</fullName>
+                <default>false</default>
+                <label>Project Start</label>
+            </value>
+            <value>
+                <fullName>Master Template</fullName>
+                <default>false</default>
+                <label>Master Template</label>
+            </value>
+            <value>
+                <fullName>Planning</fullName>
+                <default>false</default>
+                <label>Planning</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

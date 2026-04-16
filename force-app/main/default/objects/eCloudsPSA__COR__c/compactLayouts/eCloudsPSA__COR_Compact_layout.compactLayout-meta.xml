@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__COR_Compact_layout</fullName>
+    <fields>Name</fields>
+    <fields>eCloudsPSA__Summary__c</fields>
+    <fields>eCloudsPSA__COR_Status__c</fields>
+    <fields>eCloudsPSA__Hours__c</fields>
+    <label>COR Compact layout</label>
+</CompactLayout>

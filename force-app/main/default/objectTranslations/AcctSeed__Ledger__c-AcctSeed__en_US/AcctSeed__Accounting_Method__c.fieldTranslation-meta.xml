@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field defaults to “Accrual”. Select “Cash” if you want to use the cash method of accounting, “Accrual” if you want to track and report on an accrual basis, or “Accrual and Cash” if you want to track and report on both an accrual and cash basis. --></help>
+    <label><!-- Accounting Method --></label>
+    <name>AcctSeed__Accounting_Method__c</name>
+    <picklistValues>
+        <masterLabel>Accrual</masterLabel>
+        <translation><!-- Accrual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Accrual and Cash</masterLabel>
+        <translation><!-- Accrual and Cash --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cash</masterLabel>
+        <translation><!-- Cash --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

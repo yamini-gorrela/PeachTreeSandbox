@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Weekly email update to be scheduled for send out at 10 am Friday morning --></help>
+    <label><!-- Draft email for Friday am --></label>
+    <name>eCloudsPSA__Weekly_email__c</name>
+</CustomFieldTranslation>

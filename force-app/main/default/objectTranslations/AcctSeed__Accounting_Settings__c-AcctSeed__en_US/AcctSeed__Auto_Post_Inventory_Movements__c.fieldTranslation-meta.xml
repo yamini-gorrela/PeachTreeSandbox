@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- If enabled, Inventory Movements are posted when created. When toggled &apos;Off&apos;, you must set up a Scheduled Post job to post them. --></help>
+    <label><!-- Inventory Movements --></label>
+    <name>AcctSeed__Auto_Post_Inventory_Movements__c</name>
+</CustomFieldTranslation>

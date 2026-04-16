@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Open_Positions</fullName>
+    <columns>NAME</columns>
+    <columns>eCloudsPSA__Status__c</columns>
+    <columns>eCloudsPSA__Location__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>eCloudsPSA__Status__c</field>
+        <operation>equals</operation>
+        <value>Open - Approved</value>
+    </filters>
+    <label>Open Positions</label>
+</ListView>

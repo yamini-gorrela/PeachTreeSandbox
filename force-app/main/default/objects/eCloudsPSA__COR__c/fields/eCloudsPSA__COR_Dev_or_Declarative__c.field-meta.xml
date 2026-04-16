@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__COR_Dev_or_Declarative__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Select if this task requires Dev teams to be involved.</description>
+    <inlineHelpText>Select if this task requires Dev teams to be involved.</inlineHelpText>
+    <label>COR-Dev or Declarative</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Development (Kiru&apos;s team)</fullName>
+                <default>false</default>
+                <label>Development (Kiru&apos;s team)</label>
+            </value>
+            <value>
+                <fullName>Declarative Task</fullName>
+                <default>false</default>
+                <label>Declarative Task</label>
+            </value>
+            <value>
+                <fullName>Data Clean up</fullName>
+                <default>false</default>
+                <label>Data Clean up</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

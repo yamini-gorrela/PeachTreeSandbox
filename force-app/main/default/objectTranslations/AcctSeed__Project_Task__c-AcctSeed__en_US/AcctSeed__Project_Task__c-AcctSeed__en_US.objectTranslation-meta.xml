@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Project Task</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Project Tasks</value>
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Project Task: A Project Task must contain a value for the Labor Clearning GL Account field. --></errorMessage>
+        <name>AcctSeed__Value_for_Labor_GL_Account</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Project Task: A Project Task must contain a value for the Project field. --></errorMessage>
+        <name>AcctSeed__Value_for_Project</name>
+    </validationRules>
+</CustomObjectTranslation>

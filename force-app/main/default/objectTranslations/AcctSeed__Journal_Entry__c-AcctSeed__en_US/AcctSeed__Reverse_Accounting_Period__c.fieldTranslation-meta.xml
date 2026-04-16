@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select the accounting period for the auto-reverse journal entry to be created in. NOTE: This field will default to the period subsequent to the selected accounting period on the journal entry. --></help>
+    <label><!-- Reverse in this Accounting Period --></label>
+    <name>AcctSeed__Reverse_Accounting_Period__c</name>
+    <relationshipLabel><!-- Reverse Journal Entry --></relationshipLabel>
+</CustomFieldTranslation>

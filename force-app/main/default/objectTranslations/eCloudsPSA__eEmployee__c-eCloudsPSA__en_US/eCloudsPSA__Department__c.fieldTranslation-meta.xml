@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Department --></label>
+    <name>eCloudsPSA__Department__c</name>
+    <picklistValues>
+        <masterLabel>1. Marketing</masterLabel>
+        <translation><!-- 1. Marketing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>2. Sales</masterLabel>
+        <translation><!-- 2. Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>3. Operations</masterLabel>
+        <translation><!-- 3. Operations --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>4. HR</masterLabel>
+        <translation><!-- 4. HR --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>5. Finance</masterLabel>
+        <translation><!-- 5. Finance --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>6. Customer Success</masterLabel>
+        <translation><!-- 6. Customer Success --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>7. Other / Not Defined</masterLabel>
+        <translation><!-- 7. Other / Not Defined --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>8. RPA</masterLabel>
+        <translation><!-- 8. RPA --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

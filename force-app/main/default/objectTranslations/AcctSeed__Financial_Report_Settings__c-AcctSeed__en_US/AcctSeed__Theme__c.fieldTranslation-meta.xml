@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Theme --></label>
+    <name>AcctSeed__Theme__c</name>
+    <picklistValues>
+        <masterLabel>Balham</masterLabel>
+        <translation><!-- Balham --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Quartz</masterLabel>
+        <translation><!-- Quartz --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

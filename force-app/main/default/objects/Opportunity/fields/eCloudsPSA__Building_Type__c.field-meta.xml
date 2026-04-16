@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Building_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Building Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Single-family</fullName>
+                <default>false</default>
+                <label>Single-family</label>
+            </value>
+            <value>
+                <fullName>Social Housing</fullName>
+                <default>false</default>
+                <label>Social Housing</label>
+            </value>
+            <value>
+                <fullName>Townhouses</fullName>
+                <default>false</default>
+                <label>Townhouses</label>
+            </value>
+            <value>
+                <fullName>Low Rise Residential (1-6)</fullName>
+                <default>false</default>
+                <label>Low Rise Residential (1-6)</label>
+            </value>
+            <value>
+                <fullName>Mid Rise Residential (7-12)</fullName>
+                <default>false</default>
+                <label>Mid Rise Residential (7-12)</label>
+            </value>
+            <value>
+                <fullName>High Rise Residential (13+)</fullName>
+                <default>false</default>
+                <label>High Rise Residential (13+)</label>
+            </value>
+            <value>
+                <fullName>Light Industrial (warehouse, manufacturing)</fullName>
+                <default>false</default>
+                <label>Light Industrial (warehouse, manufacturing)</label>
+            </value>
+            <value>
+                <fullName>Schools (K - 12)</fullName>
+                <default>false</default>
+                <label>Schools (K - 12)</label>
+            </value>
+            <value>
+                <fullName>Fire Hall</fullName>
+                <default>false</default>
+                <label>Fire Hall</label>
+            </value>
+            <value>
+                <fullName>Community Centre (art, athletic, parks)</fullName>
+                <default>false</default>
+                <label>Community Centre (art, athletic, parks)</label>
+            </value>
+            <value>
+                <fullName>Place of Worship</fullName>
+                <default>false</default>
+                <label>Place of Worship</label>
+            </value>
+            <value>
+                <fullName>Dealerships</fullName>
+                <default>false</default>
+                <label>Dealerships</label>
+            </value>
+            <value>
+                <fullName>Entertainment (hotel, casino, theater)</fullName>
+                <default>false</default>
+                <label>Entertainment (hotel, casino, theater)</label>
+            </value>
+            <value>
+                <fullName>Commercial (office, retail, restaurant)</fullName>
+                <default>false</default>
+                <label>Commercial (office, retail, restaurant)</label>
+            </value>
+            <value>
+                <fullName>Transportation</fullName>
+                <default>false</default>
+                <label>Transportation</label>
+            </value>
+            <value>
+                <fullName>Institutional</fullName>
+                <default>false</default>
+                <label>Institutional</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

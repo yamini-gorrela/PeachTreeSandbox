@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- When applying Cash Receipts to Billings, select “Proportional Distribution” to automatically and proportionally distribute partial payments to the Billing Lines. Select “Manual” to manually apply Cash Receipt amounts to each Billing Line. The selected Cash Application Method determines how revenue is recognized when cash is received. --></help>
+    <label><!-- Cash Application Method --></label>
+    <name>AcctSeed__Cash_Application_Method__c</name>
+    <picklistValues>
+        <masterLabel>Manual</masterLabel>
+        <translation><!-- Manual --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Proportional Distribution</masterLabel>
+        <translation><!-- Proportional Distribution --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

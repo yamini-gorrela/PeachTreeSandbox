@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Badges_Percentage_Increased__c</fullName>
+    <deprecated>false</deprecated>
+    <formula>( eCloudsPSA__Number_of_Badges__c  -  eCloudsPSA__Starting_Batches__c ) /  eCloudsPSA__Number_of_Badges__c</formula>
+    <label>Badges Percentage Increased</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>1</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

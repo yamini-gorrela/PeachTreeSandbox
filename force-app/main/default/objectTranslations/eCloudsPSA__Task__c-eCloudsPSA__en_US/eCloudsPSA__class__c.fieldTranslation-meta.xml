@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- class --></label>
+    <name>eCloudsPSA__class__c</name>
+    <picklistValues>
+        <masterLabel>Ad Hoc,Defect</masterLabel>
+        <translation><!-- Ad Hoc,Defect --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Non-Development</masterLabel>
+        <translation><!-- Non-Development --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Rework,Development</masterLabel>
+        <translation><!-- Rework,Development --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

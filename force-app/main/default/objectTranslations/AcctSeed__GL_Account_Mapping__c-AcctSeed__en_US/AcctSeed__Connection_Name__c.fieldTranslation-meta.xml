@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The name of the linked connection associated with the Account on GL Account Mapping. --></help>
+    <label><!-- Connection Name --></label>
+    <name>AcctSeed__Connection_Name__c</name>
+</CustomFieldTranslation>

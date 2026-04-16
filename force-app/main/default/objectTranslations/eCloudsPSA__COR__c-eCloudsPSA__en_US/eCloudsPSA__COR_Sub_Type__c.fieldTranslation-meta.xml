@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- COR-Sub Type --></label>
+    <name>eCloudsPSA__COR_Sub_Type__c</name>
+    <picklistValues>
+        <masterLabel>Additional scope for existing Line item</masterLabel>
+        <translation><!-- Additional scope for existing Line item --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>New Feature/New Task</masterLabel>
+        <translation><!-- New Feature/New Task --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

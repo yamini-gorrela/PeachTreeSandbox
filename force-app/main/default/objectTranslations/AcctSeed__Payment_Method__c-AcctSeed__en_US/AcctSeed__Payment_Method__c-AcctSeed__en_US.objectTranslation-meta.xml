@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Payment Method</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Payment Methods</value>
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- The Account Number cannot contain any dashes or spaces. --></errorMessage>
+        <name>AcctSeed__Account_Number_without_Dashes_or_Spaces</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Error: The Routing Number must be 9 digits long. --></errorMessage>
+        <name>AcctSeed__Routing_Number_Limit</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Delete --></label>
+        <name>AcctSeed__Delete</name>
+    </webLinks>
+</CustomObjectTranslation>

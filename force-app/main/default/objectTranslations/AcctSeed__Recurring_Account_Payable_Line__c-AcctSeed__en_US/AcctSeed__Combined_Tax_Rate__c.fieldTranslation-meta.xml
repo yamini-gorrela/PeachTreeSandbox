@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This field gets its value from the Combined Tax Rate field on the related Tax Group on the Recurring Payable Line. --></help>
+    <label><!-- Combined Tax Rate --></label>
+    <name>AcctSeed__Combined_Tax_Rate__c</name>
+</CustomFieldTranslation>

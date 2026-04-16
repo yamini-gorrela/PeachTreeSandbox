@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Market --></label>
+    <name>eCloudsPSA__Market__c</name>
+    <picklistValues>
+        <masterLabel>London sales</masterLabel>
+        <translation><!-- London sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other Markets</masterLabel>
+        <translation><!-- Other Markets --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scandinavian Sales</masterLabel>
+        <translation><!-- Scandinavian Sales --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>USA</masterLabel>
+        <translation><!-- USA --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- When toggled “ON”, when creating bank reconciliations, records will not be automatically cleared. --></help>
+    <label><!-- Disable Auto-Clear job --></label>
+    <name>AcctSeed__Disable_Auto_Clear_job__c</name>
+</CustomFieldTranslation>

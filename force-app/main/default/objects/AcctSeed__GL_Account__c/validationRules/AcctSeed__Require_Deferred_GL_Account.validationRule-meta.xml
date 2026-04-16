@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Require_Deferred_GL_Account</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(AcctSeed__Deferred_GL_Account__c, ISBLANK( AcctSeed__Recognition_GL_Account__c))</errorConditionFormula>
+    <errorMessage>You must select a GL Account in the “Recognition GL Account” field if the “Deferred GL Account” checkbox is checked.</errorMessage>
+</ValidationRule>

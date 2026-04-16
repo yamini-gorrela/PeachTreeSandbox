@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- When checked, the footer will be displayed on all pages of the report --></help>
+    <label><!-- Include Footer On All Pages --></label>
+    <name>AcctSeed__Include_Footer_On_All_Pages__c</name>
+</CustomFieldTranslation>

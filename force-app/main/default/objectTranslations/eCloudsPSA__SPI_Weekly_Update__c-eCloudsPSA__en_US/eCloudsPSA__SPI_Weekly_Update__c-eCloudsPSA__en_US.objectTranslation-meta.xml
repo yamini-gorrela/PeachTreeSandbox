@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>eWeekly Sprint</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>eWeekly Sprints</value>
+    </caseValues>
+    <recordTypes>
+        <description><!-- Individual forecast for the next week - to be updated once per week --></description>
+        <label><!-- Consultants Weekly Projection --></label>
+        <name>eCloudsPSA__Consultants_Weekly_Projection</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- Weekly Sprint --></label>
+        <name>eCloudsPSA__Weekly_Sprint</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

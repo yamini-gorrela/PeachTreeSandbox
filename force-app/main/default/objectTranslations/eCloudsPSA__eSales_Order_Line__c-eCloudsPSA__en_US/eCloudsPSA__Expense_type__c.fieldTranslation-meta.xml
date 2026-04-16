@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>eCloudsPSA__Expense_type__c</name>
+    <picklistValues>
+        <masterLabel>Courier</masterLabel>
+        <translation><!-- Courier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mileage</masterLabel>
+        <translation><!-- Mileage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Others</masterLabel>
+        <translation><!-- Others --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plotting</masterLabel>
+        <translation><!-- Plotting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing</masterLabel>
+        <translation><!-- Printing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Travel</masterLabel>
+        <translation><!-- Travel --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

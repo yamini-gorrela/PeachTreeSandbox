@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This will be set automatically if the Accounting Method on the Ledger is “Accrual and Cash”. --></help>
+    <label><!-- Related Ledger --></label>
+    <name>AcctSeed__Related_Ledger__c</name>
+    <relationshipLabel><!-- Related Ledgers --></relationshipLabel>
+</CustomFieldTranslation>

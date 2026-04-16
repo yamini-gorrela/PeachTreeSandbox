@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Accounting Seed system field to control Block and Return button visibility --></help>
+    <label><!-- Show Block and Return Button --></label>
+    <name>AcctSeed__Show_Block_and_Return_Button__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This date automatically populates when the Accounting Method is changed on the ledger. If the Accounting Method is “Accrual and Cash”, then this date will be on both the primary and shadow ledgers. --></help>
+    <label><!-- Accounting Method Last Modified Date --></label>
+    <name>AcctSeed__Accounting_Method_Last_Modified_Date__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Stage__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Stage</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Qualification</fullName>
+                <default>false</default>
+                <label>Qualification</label>
+            </value>
+            <value>
+                <fullName>Needs Analysis</fullName>
+                <default>false</default>
+                <label>Needs Analysis</label>
+            </value>
+            <value>
+                <fullName>Proposal</fullName>
+                <default>false</default>
+                <label>Proposal</label>
+            </value>
+            <value>
+                <fullName>Negotiation</fullName>
+                <default>false</default>
+                <label>Negotiation</label>
+            </value>
+            <value>
+                <fullName>Initial Proposal Number</fullName>
+                <default>false</default>
+                <label>Initial Proposal Number</label>
+            </value>
+            <value>
+                <fullName>Finish Initial Setup</fullName>
+                <default>false</default>
+                <label>Finish Initial Setup</label>
+            </value>
+            <value>
+                <fullName>Reviews/Updates</fullName>
+                <default>false</default>
+                <label>Reviews/Updates</label>
+            </value>
+            <value>
+                <fullName>Notify Project Engineer</fullName>
+                <default>false</default>
+                <label>Notify Project Engineer</label>
+            </value>
+            <value>
+                <fullName>Send Proposal</fullName>
+                <default>false</default>
+                <label>Send Proposal</label>
+            </value>
+            <value>
+                <fullName>Follow Up</fullName>
+                <default>false</default>
+                <label>Follow Up</label>
+            </value>
+            <value>
+                <fullName>Closed Won</fullName>
+                <default>false</default>
+                <label>Closed Won</label>
+            </value>
+            <value>
+                <fullName>Closed Lost</fullName>
+                <default>false</default>
+                <label>Closed Lost</label>
+            </value>
+            <value>
+                <fullName>Initial RFQ</fullName>
+                <default>false</default>
+                <label>Initial RFQ</label>
+            </value>
+            <value>
+                <fullName>Send Collateral</fullName>
+                <default>false</default>
+                <label>Send Collateral</label>
+            </value>
+            <value>
+                <fullName>1. Initial Proposal Number</fullName>
+                <default>false</default>
+                <label>1. Initial Proposal Number</label>
+            </value>
+            <value>
+                <fullName>2. Finish Initial Setup</fullName>
+                <default>false</default>
+                <label>2. Finish Initial Setup</label>
+            </value>
+            <value>
+                <fullName>3. Reviews/Updates</fullName>
+                <default>false</default>
+                <label>3. Reviews/Updates</label>
+            </value>
+            <value>
+                <fullName>4. Notify Project Engineer</fullName>
+                <default>false</default>
+                <label>4. Notify Project Engineer</label>
+            </value>
+            <value>
+                <fullName>5. Send Proposal</fullName>
+                <default>false</default>
+                <label>5. Send Proposal</label>
+            </value>
+            <value>
+                <fullName>6. Submitted</fullName>
+                <default>false</default>
+                <label>6. Submitted</label>
+            </value>
+            <value>
+                <fullName>7. Follow Up</fullName>
+                <default>false</default>
+                <label>7. Follow Up</label>
+            </value>
+            <value>
+                <fullName>8. Closed Won</fullName>
+                <default>false</default>
+                <label>8. Closed Won</label>
+            </value>
+            <value>
+                <fullName>9. Closed Lost</fullName>
+                <default>false</default>
+                <label>9. Closed Lost</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- eEmployee --></label>
+    <name>eCloudsPSA__eEmployee__c</name>
+    <relationshipLabel><!-- eProposal Employee Roles --></relationshipLabel>
+</CustomFieldTranslation>

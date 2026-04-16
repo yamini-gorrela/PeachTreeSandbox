@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Rank --></label>
+    <name>eCloudsPSA__Rank__c</name>
+    <picklistValues>
+        <masterLabel>Adventurer</masterLabel>
+        <translation><!-- Adventurer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>All Star Ranger</masterLabel>
+        <translation><!-- All Star Ranger --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Double Star Ranger</masterLabel>
+        <translation><!-- Double Star Ranger --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Expeditioner</masterLabel>
+        <translation><!-- Expeditioner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Explorer</masterLabel>
+        <translation><!-- Explorer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Five Star Ranger</masterLabel>
+        <translation><!-- Five Star Ranger --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Four Star Ranger</masterLabel>
+        <translation><!-- Four Star Ranger --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hiker</masterLabel>
+        <translation><!-- Hiker --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mountaineer</masterLabel>
+        <translation><!-- Mountaineer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ranger</masterLabel>
+        <translation><!-- Ranger --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Triple Star Ranger</masterLabel>
+        <translation><!-- Triple Star Ranger --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

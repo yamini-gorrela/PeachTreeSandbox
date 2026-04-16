@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Parent record for this line. --></help>
+    <label><!-- Recurring Payable --></label>
+    <name>AcctSeed__Recurring_Account_Payable__c</name>
+    <relationshipLabel><!-- Recurring Payable Lines --></relationshipLabel>
+</CustomFieldTranslation>

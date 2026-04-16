@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Reimbursable_false_for_milage</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL( eCloudsPSA__Category__c , &apos;Travel - Mileage&apos;), eCloudsPSA__Reimbursable__c  = True)</errorConditionFormula>
+    <errorMessage>Reimbursable should be false</errorMessage>
+</ValidationRule>

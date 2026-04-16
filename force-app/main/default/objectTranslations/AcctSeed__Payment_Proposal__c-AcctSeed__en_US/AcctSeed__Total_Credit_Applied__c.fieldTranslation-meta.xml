@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Total amount from Vendor Credit Memos applied --></help>
+    <label><!-- Credit Memos Total --></label>
+    <name>AcctSeed__Total_Credit_Applied__c</name>
+</CustomFieldTranslation>

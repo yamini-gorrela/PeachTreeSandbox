@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Billing</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Billings</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Billing Fields to Merge --></label>
+        <name>AcctSeed__Billing_Fields_to_Merge</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- Billing fields to Clone --></label>
+        <name>AcctSeed__Billing_fields_to_Clone</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- CashReceiptApply --></label>
+        <name>AcctSeed__CashReceiptApply</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- CreditMemoApply --></label>
+        <name>AcctSeed__CreditMemoApply</name>
+    </fieldSets>
+    <fieldSets>
+        <label><!-- MassAddEditRows --></label>
+        <name>AcctSeed__MassAddEditRows</name>
+    </fieldSets>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Billing: The accounting period must be Open to create a record. --></errorMessage>
+        <name>AcctSeed__Accounting_Period_Open_New_Record</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Override addresses cannot be changed after the Billing has been posted. --></errorMessage>
+        <name>AcctSeed__Lock_Override_Addresses_When_Posted</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- The opportunity must be Closed/Won to create a billing. --></errorMessage>
+        <name>AcctSeed__Prevent_Create_Opportunity_Closed_Won</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Apply_Unapply_Credit_Memo --></label>
+        <name>AcctSeed__Apply_Unapply_Credit_Memo</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Calc_Tax --></label>
+        <name>AcctSeed__Calc_Tax</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Clone_With_Lines --></label>
+        <name>AcctSeed__Clone_With_Lines</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_Billing_PDFs --></label>
+        <name>AcctSeed__Create_Billing_PDFs</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_Master_Billing --></label>
+        <name>AcctSeed__Create_Master_Billing</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_PDF --></label>
+        <name>AcctSeed__Create_PDF</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Merge_Billings --></label>
+        <name>AcctSeed__Merge_Billings</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Post --></label>
+        <name>AcctSeed__Post</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Post_Billings --></label>
+        <name>AcctSeed__Post_Billings</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Receive_Payment --></label>
+        <name>AcctSeed__Receive_Payment</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Receive_Payment_Batch --></label>
+        <name>AcctSeed__Receive_Payment_Batch</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Receive_Payments --></label>
+        <name>AcctSeed__Receive_Payments</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Unpost --></label>
+        <name>AcctSeed__Unpost</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Unpost_Billings --></label>
+        <name>AcctSeed__Unpost_Billings</name>
+    </webLinks>
+</CustomObjectTranslation>

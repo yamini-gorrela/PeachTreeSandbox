@@ -1,0 +1,6 @@
+{!Contact.Name},
+
+
+Attached is your Master Billing #{!AcctSeed__Master_Billing__c.Name} dated {!AcctSeed__Master_Billing__c.AcctSeed__Date__c}. The current balance on this billing is {!AcctSeed__Master_Billing__c.AcctSeed__Balance__c}
+
+Thank you for your business.

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Estimate_Fixed__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Select Estimate or Fixed depending if your indicated price / hours of effort is fixed price or estimate.</description>
+    <inlineHelpText>Select Estimate or Fixed depending if your indicated price / hours of effort is fixed price or estimate.</inlineHelpText>
+    <label>COR-Quote Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Estimate</fullName>
+                <default>false</default>
+                <label>Estimate</label>
+            </value>
+            <value>
+                <fullName>Fixed</fullName>
+                <default>false</default>
+                <label>Fixed</label>
+            </value>
+            <value>
+                <fullName>No Cost to Client</fullName>
+                <default>false</default>
+                <label>No Cost to Client</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

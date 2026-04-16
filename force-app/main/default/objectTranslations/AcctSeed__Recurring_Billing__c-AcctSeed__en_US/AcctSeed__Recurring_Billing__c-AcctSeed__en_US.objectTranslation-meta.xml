@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Recurring Billing</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Recurring Billings</value>
+    </caseValues>
+    <fieldSets>
+        <label><!-- Recurring Billing fields to copy to Billing --></label>
+        <name>AcctSeed__Create_Billing</name>
+    </fieldSets>
+    <startsWith>Consonant</startsWith>
+    <webLinks>
+        <label><!-- Create_Billing --></label>
+        <name>AcctSeed__Create_Billing</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Create_Billings --></label>
+        <name>AcctSeed__Create_Billings</name>
+    </webLinks>
+</CustomObjectTranslation>

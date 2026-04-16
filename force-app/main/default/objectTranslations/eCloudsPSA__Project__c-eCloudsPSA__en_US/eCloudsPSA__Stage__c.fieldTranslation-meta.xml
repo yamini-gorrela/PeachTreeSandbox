@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Stage --></label>
+    <name>eCloudsPSA__Stage__c</name>
+    <picklistValues>
+        <masterLabel>Awating Kick Off</masterLabel>
+        <translation><!-- Awating Kick Off --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Initialization</masterLabel>
+        <translation><!-- Initialization --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Master Template</masterLabel>
+        <translation><!-- Master Template --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Planning</masterLabel>
+        <translation><!-- Planning --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Project Start</masterLabel>
+        <translation><!-- Project Start --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Resource Allocation</masterLabel>
+        <translation><!-- Resource Allocation --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

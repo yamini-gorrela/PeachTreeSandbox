@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Owner Type --></label>
+    <name>eCloudsPSA__Owner_Type__c</name>
+    <picklistValues>
+        <masterLabel>Civic</masterLabel>
+        <translation><!-- Civic --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Developer</masterLabel>
+        <translation><!-- Developer --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Indigenous</masterLabel>
+        <translation><!-- Indigenous --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Institution</masterLabel>
+        <translation><!-- Institution --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Private</masterLabel>
+        <translation><!-- Private --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Provincial/federal</masterLabel>
+        <translation><!-- Provincial/federal --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

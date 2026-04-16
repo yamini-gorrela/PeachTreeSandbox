@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Department__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Department</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>1. Marketing</fullName>
+                <default>false</default>
+                <label>1. Marketing</label>
+            </value>
+            <value>
+                <fullName>2. Sales</fullName>
+                <default>false</default>
+                <label>2. Sales</label>
+            </value>
+            <value>
+                <fullName>3. Operations</fullName>
+                <default>false</default>
+                <label>3. Operations</label>
+            </value>
+            <value>
+                <fullName>4. HR</fullName>
+                <default>false</default>
+                <label>4. HR</label>
+            </value>
+            <value>
+                <fullName>5. Finance</fullName>
+                <default>false</default>
+                <label>5. Finance</label>
+            </value>
+            <value>
+                <fullName>6. Customer Success</fullName>
+                <default>false</default>
+                <label>6. Customer Success</label>
+            </value>
+            <value>
+                <fullName>7. Other / Not Defined</fullName>
+                <default>false</default>
+                <label>7. Other / Not Defined</label>
+            </value>
+            <value>
+                <fullName>8. RPA</fullName>
+                <default>false</default>
+                <label>8. RPA</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

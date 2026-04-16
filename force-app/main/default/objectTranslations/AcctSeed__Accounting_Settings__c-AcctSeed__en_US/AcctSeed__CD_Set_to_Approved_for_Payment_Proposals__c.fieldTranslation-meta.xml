@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This setting is used for Payment Settings. When toggled “On”, the approved payment proposal will automatically create cash disbursements with the posting status field set to “Approved”. When toggled “Off”, approved payment proposals will create cash disbursements that have the posting statuses set by  default status configured in the org. --></help>
+    <label><!-- CD Set to Approved for Payment Proposals --></label>
+    <name>AcctSeed__CD_Set_to_Approved_for_Payment_Proposals__c</name>
+</CustomFieldTranslation>

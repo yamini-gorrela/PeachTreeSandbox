@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Standard_Assignment</fullName>
+    <fields>eCloudsPSA__eEmployee__c</fields>
+    <fields>eCloudsPSA__Employee_Weekly_Summary__c</fields>
+    <fields>eCloudsPSA__eProject__c</fields>
+    <fields>eCloudsPSA__Available_Hours__c</fields>
+    <fields>CreatedById</fields>
+    <label>Standard Assignment</label>
+</CompactLayout>

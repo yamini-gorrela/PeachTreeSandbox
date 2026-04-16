@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Accounting Seed system field to control Void button visibility --></help>
+    <label><!-- Show Void Button --></label>
+    <name>AcctSeed__Show_Void_Button__c</name>
+</CustomFieldTranslation>

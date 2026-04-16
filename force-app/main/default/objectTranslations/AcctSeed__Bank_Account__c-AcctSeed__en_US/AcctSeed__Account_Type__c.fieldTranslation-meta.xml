@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Required if this is a bank account enrolled in Payment Services. --></help>
+    <label><!-- Account Type --></label>
+    <name>AcctSeed__Account_Type__c</name>
+    <picklistValues>
+        <masterLabel>Checking</masterLabel>
+        <translation><!-- Checking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Savings</masterLabel>
+        <translation><!-- Savings --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

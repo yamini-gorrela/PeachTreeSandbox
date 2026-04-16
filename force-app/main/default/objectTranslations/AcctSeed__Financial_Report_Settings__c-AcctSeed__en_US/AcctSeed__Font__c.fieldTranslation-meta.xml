@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Font --></label>
+    <name>AcctSeed__Font__c</name>
+    <picklistValues>
+        <masterLabel>Arial</masterLabel>
+        <translation><!-- Arial --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Arial Black</masterLabel>
+        <translation><!-- Arial Black --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Calibri</masterLabel>
+        <translation><!-- Calibri --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Consolas</masterLabel>
+        <translation><!-- Consolas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Courier</masterLabel>
+        <translation><!-- Courier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Courier New</masterLabel>
+        <translation><!-- Courier New --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Franklin Gothic Medium</masterLabel>
+        <translation><!-- Franklin Gothic Medium --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Geneva</masterLabel>
+        <translation><!-- Geneva --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Helvetica</masterLabel>
+        <translation><!-- Helvetica --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Helvetica Neue</masterLabel>
+        <translation><!-- Helvetica Neue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>IBM Plex Sans</masterLabel>
+        <translation><!-- IBM Plex Sans --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Impact</masterLabel>
+        <translation><!-- Impact --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lucida Console</masterLabel>
+        <translation><!-- Lucida Console --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lucida Grande</masterLabel>
+        <translation><!-- Lucida Grande --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Menlo</masterLabel>
+        <translation><!-- Menlo --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Monaco</masterLabel>
+        <translation><!-- Monaco --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Segoe UI</masterLabel>
+        <translation><!-- Segoe UI --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tahoma</masterLabel>
+        <translation><!-- Tahoma --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Trebuchet MS</masterLabel>
+        <translation><!-- Trebuchet MS --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Verdana</masterLabel>
+        <translation><!-- Verdana --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>monospace</masterLabel>
+        <translation><!-- monospace --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>sans-serif</masterLabel>
+        <translation><!-- sans-serif --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

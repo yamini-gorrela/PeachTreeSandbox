@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Region__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Region</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Metro Vancouver</fullName>
+                <default>false</default>
+                <label>Metro Vancouver</label>
+            </value>
+            <value>
+                <fullName>Sea to Sky</fullName>
+                <default>false</default>
+                <label>Sea to Sky</label>
+            </value>
+            <value>
+                <fullName>Sunshine Coast</fullName>
+                <default>false</default>
+                <label>Sunshine Coast</label>
+            </value>
+            <value>
+                <fullName>Vancouver Island</fullName>
+                <default>false</default>
+                <label>Vancouver Island</label>
+            </value>
+            <value>
+                <fullName>Gulf Islands</fullName>
+                <default>false</default>
+                <label>Gulf Islands</label>
+            </value>
+            <value>
+                <fullName>Okanagan</fullName>
+                <default>false</default>
+                <label>Okanagan</label>
+            </value>
+            <value>
+                <fullName>Kootenays</fullName>
+                <default>false</default>
+                <label>Kootenays</label>
+            </value>
+            <value>
+                <fullName>BC North</fullName>
+                <default>false</default>
+                <label>BC North</label>
+            </value>
+            <value>
+                <fullName>Ontario</fullName>
+                <default>false</default>
+                <label>Ontario</label>
+            </value>
+            <value>
+                <fullName>Out of Province - not Ontario</fullName>
+                <default>false</default>
+                <label>Out of Province - not Ontario</label>
+            </value>
+            <value>
+                <fullName>Out of Country</fullName>
+                <default>false</default>
+                <label>Out of Country</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

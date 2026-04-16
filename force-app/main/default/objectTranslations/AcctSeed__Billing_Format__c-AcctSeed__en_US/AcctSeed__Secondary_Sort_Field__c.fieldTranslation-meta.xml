@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- The API name of the field used to sort the Billings. Applies when the PDF Format’s Type is Master Billing. --></help>
+    <label><!-- Master Billing Sort Field --></label>
+    <name>AcctSeed__Secondary_Sort_Field__c</name>
+</CustomFieldTranslation>

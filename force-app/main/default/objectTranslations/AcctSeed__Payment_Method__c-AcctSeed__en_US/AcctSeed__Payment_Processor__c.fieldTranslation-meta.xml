@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Select the Payment Processor to use for this Payment Method --></help>
+    <label><!-- Payment Processor --></label>
+    <name>AcctSeed__Payment_Processor__c</name>
+    <relationshipLabel><!-- Payment Methods --></relationshipLabel>
+</CustomFieldTranslation>

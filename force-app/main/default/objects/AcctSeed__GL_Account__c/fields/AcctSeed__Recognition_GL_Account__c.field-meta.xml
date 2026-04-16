@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Recognition_GL_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <inlineHelpText>Used for the Multi-Book, Cash Ledger Only. Select a GL Account in this field if the “Deferred GL Account” checkbox is checked. This will be the default GL Account used for recognizing Revenue or Expenses on a Multibook Cash ledger.</inlineHelpText>
+    <label>Recognition GL Account</label>
+    <referenceTo>AcctSeed__GL_Account__c</referenceTo>
+    <relationshipLabel>General Ledger Accounts (Recognition GL Account)</relationshipLabel>
+    <relationshipName>General_Ledger_Accounts</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

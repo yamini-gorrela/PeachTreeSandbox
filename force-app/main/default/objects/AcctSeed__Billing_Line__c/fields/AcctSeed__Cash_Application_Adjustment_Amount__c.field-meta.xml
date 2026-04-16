@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AcctSeed__Cash_Application_Adjustment_Amount__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Amount adjusted for this specific Billing Line. This is a roll up of Billing Cash Receipt adjusted amounts related to this specific Billing Line.</description>
+    <inlineHelpText>The amount adjusted, discounted or written off when applying payment.</inlineHelpText>
+    <label>Cash Application Adjustment Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

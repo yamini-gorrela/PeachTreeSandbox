@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__Worker_Hr__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>VALUE(RPAD(TEXT((VALUE(MID(TEXT((eCloudsPSA__End_Time__c - eCloudsPSA__Start_Time__c) / 3600000),FIND(&quot;.&quot;,TEXT((eCloudsPSA__End_Time__c - eCloudsPSA__Start_Time__c) / 3600000))+1,2)))* 60),4,&apos;0&apos;))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Worker Hr</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>4</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

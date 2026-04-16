@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Late Tasks (in Tasks) --></label>
+    <name>eCloudsPSA__Late_Tasks_in_Tasks__c</name>
+</CustomFieldTranslation>

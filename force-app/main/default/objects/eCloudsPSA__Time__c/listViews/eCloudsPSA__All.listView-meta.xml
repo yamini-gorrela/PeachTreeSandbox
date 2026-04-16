@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>eCloudsPSA__All</fullName>
+    <columns>NAME</columns>
+    <columns>eCloudsPSA__eEmployee__c</columns>
+    <columns>eCloudsPSA__Employee_Weekly_Summary__c</columns>
+    <columns>eCloudsPSA__Start_Time__c</columns>
+    <columns>eCloudsPSA__End_Time__c</columns>
+    <columns>CREATEDBY_USER</columns>
+    <columns>UPDATEDBY_USER</columns>
+    <columns>eCloudsPSA__Year_Week_Email__c</columns>
+    <columns>eCloudsPSA__Week__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

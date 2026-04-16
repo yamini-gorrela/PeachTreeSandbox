@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub Type --></label>
+    <name>eCloudsPSA__Category__c</name>
+    <picklistValues>
+        <masterLabel>Courier</masterLabel>
+        <translation><!-- Courier --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>External Plotting</masterLabel>
+        <translation><!-- External Plotting --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Interest on Late Payment</masterLabel>
+        <translation><!-- Interest on Late Payment --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mileage</masterLabel>
+        <translation><!-- Mileage --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Parking</masterLabel>
+        <translation><!-- Parking --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plots - 24x18 Arch C</masterLabel>
+        <translation><!-- Plots - 24x18 Arch C --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plots - 24x36 Arch D</masterLabel>
+        <translation><!-- Plots - 24x36 Arch D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plots - 34x22 Ansi D</masterLabel>
+        <translation><!-- Plots - 34x22 Ansi D --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plots - 36x48 Arch E</masterLabel>
+        <translation><!-- Plots - 36x48 Arch E --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Plots - 42x30 Arch E1</masterLabel>
+        <translation><!-- Plots - 42x30 Arch E1 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing B&amp;W - 11x17</masterLabel>
+        <translation><!-- Printing B&amp;W - 11x17 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing B&amp;W - 12x18</masterLabel>
+        <translation><!-- Printing B&amp;W - 12x18 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing B&amp;W - 8.5x11</masterLabel>
+        <translation><!-- Printing B&amp;W - 8.5x11 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing B&amp;W - Legal</masterLabel>
+        <translation><!-- Printing B&amp;W - Legal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing Color - 11x17</masterLabel>
+        <translation><!-- Printing Color - 11x17 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing Color - 12x18</masterLabel>
+        <translation><!-- Printing Color - 12x18 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing Color - 8.5x11</masterLabel>
+        <translation><!-- Printing Color - 8.5x11 --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Printing Color - Legal</masterLabel>
+        <translation><!-- Printing Color - Legal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Travel - Airfair</masterLabel>
+        <translation><!-- Travel - Airfair --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Travel - Hotel Cost</masterLabel>
+        <translation><!-- Travel - Hotel Cost --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Travel - Meal</masterLabel>
+        <translation><!-- Travel - Meal --></translation>
+    </picklistValues>
+</CustomFieldTranslation>
